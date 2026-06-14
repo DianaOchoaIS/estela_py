@@ -1,0 +1,893 @@
+2026-06-09T22:57:52.808443 - INICIO | Lyon API CLI
+2026-06-09T22:57:54.981504 - BUSINESS | id=1 | ciclos=2
+2026-06-09T22:57:54.983450 - CYCLE | business=1 | cycle=23
+2026-06-09T22:57:54.983450 - PLAN | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2024-12-02->2026-06-09 | ventanas=80 | dias_por_ventana=7
+2026-06-09T22:57:54.983450 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2024-12-02->2024-12-08 | ventana=1/80
+2026-06-09T22:57:58.165591 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2024-12-02->2024-12-08 | ventana=1/80 | registros=1586 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-09T22:58:00.088668 - FILTRO | tabla=LyonAsistencias | nuevos=1586 de 1586
+2026-06-09T22:58:00.155140 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-09T22:58:00.157155 - INSERT | tabla=LyonAsistencias | registros=1586 | chunks=4 | chunk_size=500
+2026-06-09T22:59:58.644405 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1586 | insertadas=500 | errores_fila=0 | avance=31.5%
+2026-06-09T23:01:56.821727 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1586 | insertadas=500 | errores_fila=0 | avance=63.1%
+2026-06-09T23:03:55.483669 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1586 | insertadas=500 | errores_fila=0 | avance=94.6%
+2026-06-09T23:04:16.242509 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1586 de 1586 | insertadas=86 | errores_fila=0 | avance=100.0%
+2026-06-09T23:04:16.356782 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2024-12-09->2024-12-15 | ventana=2/80
+2026-06-09T23:04:19.095477 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2024-12-09->2024-12-15 | ventana=2/80 | registros=1834 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-09T23:04:19.573171 - FILTRO | tabla=LyonAsistencias | nuevos=1834 de 1834
+2026-06-09T23:04:19.636895 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-09T23:04:19.636895 - INSERT | tabla=LyonAsistencias | registros=1834 | chunks=4 | chunk_size=500
+2026-06-09T23:06:19.937889 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1834 | insertadas=500 | errores_fila=0 | avance=27.3%
+2026-06-09T23:08:22.895212 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1834 | insertadas=500 | errores_fila=0 | avance=54.5%
+2026-06-09T23:10:35.325513 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1834 | insertadas=500 | errores_fila=0 | avance=81.8%
+2026-06-09T23:12:02.268600 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1834 de 1834 | insertadas=334 | errores_fila=0 | avance=100.0%
+2026-06-09T23:12:02.394779 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2024-12-16->2024-12-22 | ventana=3/80
+2026-06-09T23:12:05.390334 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2024-12-16->2024-12-22 | ventana=3/80 | registros=1771 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-09T23:12:06.461611 - FILTRO | tabla=LyonAsistencias | nuevos=1771 de 1771
+2026-06-09T23:12:06.533233 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-09T23:12:06.540673 - INSERT | tabla=LyonAsistencias | registros=1771 | chunks=4 | chunk_size=500
+2026-06-09T23:14:18.920733 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1771 | insertadas=500 | errores_fila=0 | avance=28.2%
+2026-06-09T23:16:23.431998 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1771 | insertadas=500 | errores_fila=0 | avance=56.5%
+2026-06-09T23:18:25.857915 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1771 | insertadas=500 | errores_fila=0 | avance=84.7%
+2026-06-09T23:19:31.775135 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1771 de 1771 | insertadas=271 | errores_fila=0 | avance=100.0%
+2026-06-09T23:19:31.948631 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2024-12-23->2024-12-29 | ventana=4/80
+2026-06-09T23:19:34.848856 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2024-12-23->2024-12-29 | ventana=4/80 | registros=1362 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-09T23:19:35.406116 - FILTRO | tabla=LyonAsistencias | nuevos=1362 de 1362
+2026-06-09T23:19:35.448440 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-09T23:19:35.453300 - INSERT | tabla=LyonAsistencias | registros=1362 | chunks=3 | chunk_size=500
+2026-06-09T23:21:38.734304 - CHUNK OK | tabla=LyonAsistencias | 1/3 | filas=1-500 de 1362 | insertadas=500 | errores_fila=0 | avance=36.7%
+2026-06-09T23:23:39.957385 - CHUNK OK | tabla=LyonAsistencias | 2/3 | filas=501-1000 de 1362 | insertadas=500 | errores_fila=0 | avance=73.4%
+2026-06-09T23:25:08.687094 - CHUNK OK | tabla=LyonAsistencias | 3/3 | filas=1001-1362 de 1362 | insertadas=362 | errores_fila=0 | avance=100.0%
+2026-06-09T23:25:08.805041 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2024-12-30->2025-01-05 | ventana=5/80
+2026-06-09T23:25:11.538222 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2024-12-30->2025-01-05 | ventana=5/80 | registros=1675 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-09T23:25:13.332051 - FILTRO | tabla=LyonAsistencias | nuevos=1675 de 1675
+2026-06-09T23:25:13.387895 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-09T23:25:13.388880 - INSERT | tabla=LyonAsistencias | registros=1675 | chunks=4 | chunk_size=500
+2026-06-09T23:27:14.766356 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1675 | insertadas=500 | errores_fila=0 | avance=29.9%
+2026-06-09T23:29:17.022531 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1675 | insertadas=500 | errores_fila=0 | avance=59.7%
+2026-06-09T23:31:25.703818 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1675 | insertadas=500 | errores_fila=0 | avance=89.6%
+2026-06-09T23:32:08.446277 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1675 de 1675 | insertadas=175 | errores_fila=0 | avance=100.0%
+2026-06-09T23:32:08.595210 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-01-06->2025-01-12 | ventana=6/80
+2026-06-09T23:32:12.067240 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-01-06->2025-01-12 | ventana=6/80 | registros=3140 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-09T23:32:13.709789 - FILTRO | tabla=LyonAsistencias | nuevos=3140 de 3140
+2026-06-09T23:32:13.770546 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-09T23:32:13.770546 - INSERT | tabla=LyonAsistencias | registros=3140 | chunks=7 | chunk_size=500
+2026-06-09T23:34:17.659201 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3140 | insertadas=500 | errores_fila=0 | avance=15.9%
+2026-06-09T23:36:18.339129 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3140 | insertadas=500 | errores_fila=0 | avance=31.8%
+2026-06-09T23:38:21.364771 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3140 | insertadas=500 | errores_fila=0 | avance=47.8%
+2026-06-09T23:40:23.695927 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3140 | insertadas=500 | errores_fila=0 | avance=63.7%
+2026-06-09T23:42:29.699338 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3140 | insertadas=500 | errores_fila=0 | avance=79.6%
+2026-06-09T23:44:41.288539 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3140 | insertadas=500 | errores_fila=0 | avance=95.5%
+2026-06-09T23:45:20.331731 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3140 de 3140 | insertadas=140 | errores_fila=0 | avance=100.0%
+2026-06-09T23:45:20.445348 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-01-13->2025-01-19 | ventana=7/80
+2026-06-09T23:45:25.624992 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-01-13->2025-01-19 | ventana=7/80 | registros=3418 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-09T23:45:27.746930 - FILTRO | tabla=LyonAsistencias | nuevos=3418 de 3418
+2026-06-09T23:45:27.835060 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-09T23:45:27.835060 - INSERT | tabla=LyonAsistencias | registros=3418 | chunks=7 | chunk_size=500
+2026-06-09T23:47:40.859118 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3418 | insertadas=500 | errores_fila=0 | avance=14.6%
+2026-06-09T23:49:46.580365 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3418 | insertadas=500 | errores_fila=0 | avance=29.3%
+2026-06-09T23:51:48.819637 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3418 | insertadas=500 | errores_fila=0 | avance=43.9%
+2026-06-09T23:53:55.579063 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3418 | insertadas=500 | errores_fila=0 | avance=58.5%
+2026-06-09T23:55:59.401578 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3418 | insertadas=500 | errores_fila=0 | avance=73.1%
+2026-06-09T23:58:17.438253 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3418 | insertadas=500 | errores_fila=0 | avance=87.8%
+2026-06-10T00:00:03.559893 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3418 de 3418 | insertadas=418 | errores_fila=0 | avance=100.0%
+2026-06-10T00:00:03.691562 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-01-20->2025-01-26 | ventana=8/80
+2026-06-10T00:00:07.738562 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-01-20->2025-01-26 | ventana=8/80 | registros=3419 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T00:00:08.396623 - FILTRO | tabla=LyonAsistencias | nuevos=3419 de 3419
+2026-06-10T00:00:08.532670 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T00:00:08.546131 - INSERT | tabla=LyonAsistencias | registros=3419 | chunks=7 | chunk_size=500
+2026-06-10T00:02:18.249376 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3419 | insertadas=500 | errores_fila=0 | avance=14.6%
+2026-06-10T00:04:31.115286 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3419 | insertadas=500 | errores_fila=0 | avance=29.2%
+2026-06-10T00:06:41.145449 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3419 | insertadas=500 | errores_fila=0 | avance=43.9%
+2026-06-10T00:08:50.638135 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3419 | insertadas=500 | errores_fila=0 | avance=58.5%
+2026-06-10T00:10:59.307363 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3419 | insertadas=500 | errores_fila=0 | avance=73.1%
+2026-06-10T00:13:08.309672 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3419 | insertadas=500 | errores_fila=0 | avance=87.7%
+2026-06-10T00:14:53.803532 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3419 de 3419 | insertadas=419 | errores_fila=0 | avance=100.0%
+2026-06-10T00:14:53.930317 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-01-27->2025-02-02 | ventana=9/80
+2026-06-10T00:14:58.020311 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-01-27->2025-02-02 | ventana=9/80 | registros=3461 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T00:14:58.717803 - FILTRO | tabla=LyonAsistencias | nuevos=3461 de 3461
+2026-06-10T00:14:58.796468 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T00:14:58.796468 - INSERT | tabla=LyonAsistencias | registros=3461 | chunks=7 | chunk_size=500
+2026-06-10T00:17:03.747616 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3461 | insertadas=500 | errores_fila=0 | avance=14.4%
+2026-06-10T00:19:13.565343 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3461 | insertadas=500 | errores_fila=0 | avance=28.9%
+2026-06-10T00:21:23.606349 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3461 | insertadas=500 | errores_fila=0 | avance=43.3%
+2026-06-10T00:23:38.360607 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3461 | insertadas=500 | errores_fila=0 | avance=57.8%
+2026-06-10T00:25:36.476520 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3461 | insertadas=500 | errores_fila=0 | avance=72.2%
+2026-06-10T00:27:39.047347 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3461 | insertadas=500 | errores_fila=0 | avance=86.7%
+2026-06-10T00:29:38.436721 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3461 de 3461 | insertadas=461 | errores_fila=0 | avance=100.0%
+2026-06-10T00:29:38.548096 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-02-03->2025-02-09 | ventana=10/80
+2026-06-10T00:29:41.564744 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-02-03->2025-02-09 | ventana=10/80 | registros=3378 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T00:29:42.879257 - FILTRO | tabla=LyonAsistencias | nuevos=3378 de 3378
+2026-06-10T00:29:42.963982 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T00:29:42.963982 - INSERT | tabla=LyonAsistencias | registros=3378 | chunks=7 | chunk_size=500
+2026-06-10T00:31:39.143127 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3378 | insertadas=500 | errores_fila=0 | avance=14.8%
+2026-06-10T00:33:34.531516 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3378 | insertadas=500 | errores_fila=0 | avance=29.6%
+2026-06-10T00:35:29.934371 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3378 | insertadas=500 | errores_fila=0 | avance=44.4%
+2026-06-10T00:37:26.135723 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3378 | insertadas=500 | errores_fila=0 | avance=59.2%
+2026-06-10T00:39:21.762720 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3378 | insertadas=500 | errores_fila=0 | avance=74.0%
+2026-06-10T00:41:17.280211 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3378 | insertadas=500 | errores_fila=0 | avance=88.8%
+2026-06-10T00:42:44.365252 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3378 de 3378 | insertadas=378 | errores_fila=0 | avance=100.0%
+2026-06-10T00:42:44.490589 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-02-10->2025-02-16 | ventana=11/80
+2026-06-10T00:42:48.437990 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-02-10->2025-02-16 | ventana=11/80 | registros=3411 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T00:42:49.121969 - FILTRO | tabla=LyonAsistencias | nuevos=3411 de 3411
+2026-06-10T00:42:49.190894 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T00:42:49.206233 - INSERT | tabla=LyonAsistencias | registros=3411 | chunks=7 | chunk_size=500
+2026-06-10T00:44:45.328168 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3411 | insertadas=500 | errores_fila=0 | avance=14.7%
+2026-06-10T00:46:40.894131 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3411 | insertadas=500 | errores_fila=0 | avance=29.3%
+2026-06-10T00:48:36.032355 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3411 | insertadas=500 | errores_fila=0 | avance=44.0%
+2026-06-10T00:50:31.429743 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3411 | insertadas=500 | errores_fila=0 | avance=58.6%
+2026-06-10T00:52:26.930153 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3411 | insertadas=500 | errores_fila=0 | avance=73.3%
+2026-06-10T00:54:22.886863 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3411 | insertadas=500 | errores_fila=0 | avance=88.0%
+2026-06-10T00:55:59.655094 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3411 de 3411 | insertadas=411 | errores_fila=0 | avance=100.0%
+2026-06-10T00:55:59.783141 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-02-17->2025-02-23 | ventana=12/80
+2026-06-10T00:56:03.695478 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-02-17->2025-02-23 | ventana=12/80 | registros=3437 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T00:56:04.335417 - FILTRO | tabla=LyonAsistencias | nuevos=3437 de 3437
+2026-06-10T00:56:04.428231 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T00:56:04.432271 - INSERT | tabla=LyonAsistencias | registros=3437 | chunks=7 | chunk_size=500
+2026-06-10T00:58:00.485571 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3437 | insertadas=500 | errores_fila=0 | avance=14.5%
+2026-06-10T00:59:55.615367 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3437 | insertadas=500 | errores_fila=0 | avance=29.1%
+2026-06-10T01:01:51.198563 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3437 | insertadas=500 | errores_fila=0 | avance=43.6%
+2026-06-10T01:03:47.078754 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3437 | insertadas=500 | errores_fila=0 | avance=58.2%
+2026-06-10T01:05:44.669922 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3437 | insertadas=500 | errores_fila=0 | avance=72.7%
+2026-06-10T01:07:41.672902 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3437 | insertadas=500 | errores_fila=0 | avance=87.3%
+2026-06-10T01:09:22.360677 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3437 de 3437 | insertadas=437 | errores_fila=0 | avance=100.0%
+2026-06-10T01:09:22.481156 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-02-24->2025-03-02 | ventana=13/80
+2026-06-10T01:09:26.485749 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-02-24->2025-03-02 | ventana=13/80 | registros=3416 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T01:09:27.246447 - FILTRO | tabla=LyonAsistencias | nuevos=3416 de 3416
+2026-06-10T01:09:27.325665 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T01:09:27.329134 - INSERT | tabla=LyonAsistencias | registros=3416 | chunks=7 | chunk_size=500
+2026-06-10T01:11:22.900046 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3416 | insertadas=500 | errores_fila=0 | avance=14.6%
+2026-06-10T01:13:19.953470 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3416 | insertadas=500 | errores_fila=0 | avance=29.3%
+2026-06-10T01:15:19.031555 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3416 | insertadas=500 | errores_fila=0 | avance=43.9%
+2026-06-10T01:17:20.923447 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3416 | insertadas=500 | errores_fila=0 | avance=58.5%
+2026-06-10T01:19:22.375077 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3416 | insertadas=500 | errores_fila=0 | avance=73.2%
+2026-06-10T01:21:21.170046 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3416 | insertadas=500 | errores_fila=0 | avance=87.8%
+2026-06-10T01:23:02.228074 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3416 de 3416 | insertadas=416 | errores_fila=0 | avance=100.0%
+2026-06-10T01:23:02.345834 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-03-03->2025-03-09 | ventana=14/80
+2026-06-10T01:23:05.703557 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-03-03->2025-03-09 | ventana=14/80 | registros=3446 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T01:23:06.707587 - FILTRO | tabla=LyonAsistencias | nuevos=3446 de 3446
+2026-06-10T01:23:06.790495 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T01:23:06.806460 - INSERT | tabla=LyonAsistencias | registros=3446 | chunks=7 | chunk_size=500
+2026-06-10T01:25:03.891434 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3446 | insertadas=500 | errores_fila=0 | avance=14.5%
+2026-06-10T01:26:59.441430 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3446 | insertadas=500 | errores_fila=0 | avance=29.0%
+2026-06-10T01:28:56.106080 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3446 | insertadas=500 | errores_fila=0 | avance=43.5%
+2026-06-10T01:30:51.687022 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3446 | insertadas=500 | errores_fila=0 | avance=58.0%
+2026-06-10T01:32:49.921336 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3446 | insertadas=500 | errores_fila=0 | avance=72.5%
+2026-06-10T01:34:49.436347 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3446 | insertadas=500 | errores_fila=0 | avance=87.1%
+2026-06-10T01:36:37.356085 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3446 de 3446 | insertadas=446 | errores_fila=0 | avance=100.0%
+2026-06-10T01:36:37.474739 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-03-10->2025-03-16 | ventana=15/80
+2026-06-10T01:36:41.544259 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-03-10->2025-03-16 | ventana=15/80 | registros=3418 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T01:36:42.787134 - FILTRO | tabla=LyonAsistencias | nuevos=3418 de 3418
+2026-06-10T01:36:42.886223 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T01:36:42.886223 - INSERT | tabla=LyonAsistencias | registros=3418 | chunks=7 | chunk_size=500
+2026-06-10T01:38:38.960326 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3418 | insertadas=500 | errores_fila=0 | avance=14.6%
+2026-06-10T01:40:35.783103 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3418 | insertadas=500 | errores_fila=0 | avance=29.3%
+2026-06-10T01:42:32.237114 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3418 | insertadas=500 | errores_fila=0 | avance=43.9%
+2026-06-10T01:44:27.931276 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3418 | insertadas=500 | errores_fila=0 | avance=58.5%
+2026-06-10T01:46:23.984161 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3418 | insertadas=500 | errores_fila=0 | avance=73.1%
+2026-06-10T01:48:19.861218 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3418 | insertadas=500 | errores_fila=0 | avance=87.8%
+2026-06-10T01:49:56.311771 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3418 de 3418 | insertadas=418 | errores_fila=0 | avance=100.0%
+2026-06-10T01:49:56.419593 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-03-17->2025-03-23 | ventana=16/80
+2026-06-10T01:50:00.141313 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-03-17->2025-03-23 | ventana=16/80 | registros=3372 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T01:50:00.946140 - FILTRO | tabla=LyonAsistencias | nuevos=3372 de 3372
+2026-06-10T01:50:01.051190 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T01:50:01.056193 - INSERT | tabla=LyonAsistencias | registros=3372 | chunks=7 | chunk_size=500
+2026-06-10T01:51:56.835164 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3372 | insertadas=500 | errores_fila=0 | avance=14.8%
+2026-06-10T01:53:55.059613 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3372 | insertadas=500 | errores_fila=0 | avance=29.7%
+2026-06-10T01:55:51.416919 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3372 | insertadas=500 | errores_fila=0 | avance=44.5%
+2026-06-10T01:57:48.340034 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3372 | insertadas=500 | errores_fila=0 | avance=59.3%
+2026-06-10T01:59:43.810819 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3372 | insertadas=500 | errores_fila=0 | avance=74.1%
+2026-06-10T02:01:40.265982 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3372 | insertadas=500 | errores_fila=0 | avance=89.0%
+2026-06-10T02:03:06.225451 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3372 de 3372 | insertadas=372 | errores_fila=0 | avance=100.0%
+2026-06-10T02:03:06.346817 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-03-24->2025-03-30 | ventana=17/80
+2026-06-10T02:03:09.360508 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-03-24->2025-03-30 | ventana=17/80 | registros=3548 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T02:03:10.156480 - FILTRO | tabla=LyonAsistencias | nuevos=3548 de 3548
+2026-06-10T02:03:10.254102 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T02:03:10.257658 - INSERT | tabla=LyonAsistencias | registros=3548 | chunks=8 | chunk_size=500
+2026-06-10T02:05:05.340083 - CHUNK OK | tabla=LyonAsistencias | 1/8 | filas=1-500 de 3548 | insertadas=500 | errores_fila=0 | avance=14.1%
+2026-06-10T02:07:00.302736 - CHUNK OK | tabla=LyonAsistencias | 2/8 | filas=501-1000 de 3548 | insertadas=500 | errores_fila=0 | avance=28.2%
+2026-06-10T02:08:57.147740 - CHUNK OK | tabla=LyonAsistencias | 3/8 | filas=1001-1500 de 3548 | insertadas=500 | errores_fila=0 | avance=42.3%
+2026-06-10T02:10:52.075179 - CHUNK OK | tabla=LyonAsistencias | 4/8 | filas=1501-2000 de 3548 | insertadas=500 | errores_fila=0 | avance=56.4%
+2026-06-10T02:12:47.334384 - CHUNK OK | tabla=LyonAsistencias | 5/8 | filas=2001-2500 de 3548 | insertadas=500 | errores_fila=0 | avance=70.5%
+2026-06-10T02:14:42.563919 - CHUNK OK | tabla=LyonAsistencias | 6/8 | filas=2501-3000 de 3548 | insertadas=500 | errores_fila=0 | avance=84.6%
+2026-06-10T02:16:38.093118 - CHUNK OK | tabla=LyonAsistencias | 7/8 | filas=3001-3500 de 3548 | insertadas=500 | errores_fila=0 | avance=98.6%
+2026-06-10T02:16:49.119134 - CHUNK OK | tabla=LyonAsistencias | 8/8 | filas=3501-3548 de 3548 | insertadas=48 | errores_fila=0 | avance=100.0%
+2026-06-10T02:16:49.244155 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-03-31->2025-04-06 | ventana=18/80
+2026-06-10T02:16:52.235874 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-03-31->2025-04-06 | ventana=18/80 | registros=3451 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T02:16:52.989656 - FILTRO | tabla=LyonAsistencias | nuevos=3451 de 3451
+2026-06-10T02:16:53.069066 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T02:16:53.069066 - INSERT | tabla=LyonAsistencias | registros=3451 | chunks=7 | chunk_size=500
+2026-06-10T02:18:48.869508 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3451 | insertadas=500 | errores_fila=0 | avance=14.5%
+2026-06-10T02:20:44.632784 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3451 | insertadas=500 | errores_fila=0 | avance=29.0%
+2026-06-10T02:22:40.728360 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3451 | insertadas=500 | errores_fila=0 | avance=43.5%
+2026-06-10T02:24:35.743389 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3451 | insertadas=500 | errores_fila=0 | avance=58.0%
+2026-06-10T02:26:30.498333 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3451 | insertadas=500 | errores_fila=0 | avance=72.4%
+2026-06-10T02:28:25.790853 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3451 | insertadas=500 | errores_fila=0 | avance=86.9%
+2026-06-10T02:30:09.381975 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3451 de 3451 | insertadas=451 | errores_fila=0 | avance=100.0%
+2026-06-10T02:30:09.517356 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-04-07->2025-04-13 | ventana=19/80
+2026-06-10T02:30:14.492944 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-04-07->2025-04-13 | ventana=19/80 | registros=3489 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T02:30:15.300742 - FILTRO | tabla=LyonAsistencias | nuevos=3489 de 3489
+2026-06-10T02:30:15.395851 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T02:30:15.395851 - INSERT | tabla=LyonAsistencias | registros=3489 | chunks=7 | chunk_size=500
+2026-06-10T02:32:13.047816 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3489 | insertadas=500 | errores_fila=0 | avance=14.3%
+2026-06-10T02:34:09.294165 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3489 | insertadas=500 | errores_fila=0 | avance=28.7%
+2026-06-10T02:36:07.336203 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3489 | insertadas=500 | errores_fila=0 | avance=43.0%
+2026-06-10T02:38:03.070847 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3489 | insertadas=500 | errores_fila=0 | avance=57.3%
+2026-06-10T02:40:01.277849 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3489 | insertadas=500 | errores_fila=0 | avance=71.7%
+2026-06-10T02:41:55.778331 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3489 | insertadas=500 | errores_fila=0 | avance=86.0%
+2026-06-10T02:43:48.478173 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3489 de 3489 | insertadas=489 | errores_fila=0 | avance=100.0%
+2026-06-10T02:43:48.596320 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-04-14->2025-04-20 | ventana=20/80
+2026-06-10T02:43:51.604306 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-04-14->2025-04-20 | ventana=20/80 | registros=3494 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T02:43:52.534510 - FILTRO | tabla=LyonAsistencias | nuevos=3494 de 3494
+2026-06-10T02:43:52.634536 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T02:43:52.650931 - INSERT | tabla=LyonAsistencias | registros=3494 | chunks=7 | chunk_size=500
+2026-06-10T02:45:48.224337 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3494 | insertadas=500 | errores_fila=0 | avance=14.3%
+2026-06-10T02:47:44.100547 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3494 | insertadas=500 | errores_fila=0 | avance=28.6%
+2026-06-10T02:49:40.495887 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3494 | insertadas=500 | errores_fila=0 | avance=42.9%
+2026-06-10T02:51:36.226757 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3494 | insertadas=500 | errores_fila=0 | avance=57.2%
+2026-06-10T02:53:32.967437 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3494 | insertadas=500 | errores_fila=0 | avance=71.6%
+2026-06-10T02:55:29.031143 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3494 | insertadas=500 | errores_fila=0 | avance=85.9%
+2026-06-10T02:57:22.575324 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3494 de 3494 | insertadas=494 | errores_fila=0 | avance=100.0%
+2026-06-10T02:57:22.700313 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-04-21->2025-04-27 | ventana=21/80
+2026-06-10T02:57:26.068299 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-04-21->2025-04-27 | ventana=21/80 | registros=3543 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T02:57:26.875274 - FILTRO | tabla=LyonAsistencias | nuevos=3543 de 3543
+2026-06-10T02:57:26.975479 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T02:57:26.978479 - INSERT | tabla=LyonAsistencias | registros=3543 | chunks=8 | chunk_size=500
+2026-06-10T02:59:22.997698 - CHUNK OK | tabla=LyonAsistencias | 1/8 | filas=1-500 de 3543 | insertadas=500 | errores_fila=0 | avance=14.1%
+2026-06-10T03:01:18.541653 - CHUNK OK | tabla=LyonAsistencias | 2/8 | filas=501-1000 de 3543 | insertadas=500 | errores_fila=0 | avance=28.2%
+2026-06-10T03:03:14.155876 - CHUNK OK | tabla=LyonAsistencias | 3/8 | filas=1001-1500 de 3543 | insertadas=500 | errores_fila=0 | avance=42.3%
+2026-06-10T03:05:09.882507 - CHUNK OK | tabla=LyonAsistencias | 4/8 | filas=1501-2000 de 3543 | insertadas=500 | errores_fila=0 | avance=56.4%
+2026-06-10T03:07:07.139048 - CHUNK OK | tabla=LyonAsistencias | 5/8 | filas=2001-2500 de 3543 | insertadas=500 | errores_fila=0 | avance=70.6%
+2026-06-10T03:09:05.874273 - CHUNK OK | tabla=LyonAsistencias | 6/8 | filas=2501-3000 de 3543 | insertadas=500 | errores_fila=0 | avance=84.7%
+2026-06-10T03:11:01.484279 - CHUNK OK | tabla=LyonAsistencias | 7/8 | filas=3001-3500 de 3543 | insertadas=500 | errores_fila=0 | avance=98.8%
+2026-06-10T03:11:11.483009 - CHUNK OK | tabla=LyonAsistencias | 8/8 | filas=3501-3543 de 3543 | insertadas=43 | errores_fila=0 | avance=100.0%
+2026-06-10T03:11:11.609962 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-04-28->2025-05-04 | ventana=22/80
+2026-06-10T03:11:14.715276 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-04-28->2025-05-04 | ventana=22/80 | registros=3502 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T03:11:15.650922 - FILTRO | tabla=LyonAsistencias | nuevos=3502 de 3502
+2026-06-10T03:11:15.736082 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T03:11:15.736082 - INSERT | tabla=LyonAsistencias | registros=3502 | chunks=8 | chunk_size=500
+2026-06-10T03:13:11.772567 - CHUNK OK | tabla=LyonAsistencias | 1/8 | filas=1-500 de 3502 | insertadas=500 | errores_fila=0 | avance=14.3%
+2026-06-10T03:15:07.306073 - CHUNK OK | tabla=LyonAsistencias | 2/8 | filas=501-1000 de 3502 | insertadas=500 | errores_fila=0 | avance=28.6%
+2026-06-10T03:17:03.627328 - CHUNK OK | tabla=LyonAsistencias | 3/8 | filas=1001-1500 de 3502 | insertadas=500 | errores_fila=0 | avance=42.8%
+2026-06-10T03:18:59.922644 - CHUNK OK | tabla=LyonAsistencias | 4/8 | filas=1501-2000 de 3502 | insertadas=500 | errores_fila=0 | avance=57.1%
+2026-06-10T03:20:55.487812 - CHUNK OK | tabla=LyonAsistencias | 5/8 | filas=2001-2500 de 3502 | insertadas=500 | errores_fila=0 | avance=71.4%
+2026-06-10T03:22:51.772302 - CHUNK OK | tabla=LyonAsistencias | 6/8 | filas=2501-3000 de 3502 | insertadas=500 | errores_fila=0 | avance=85.7%
+2026-06-10T03:24:49.152914 - CHUNK OK | tabla=LyonAsistencias | 7/8 | filas=3001-3500 de 3502 | insertadas=500 | errores_fila=0 | avance=99.9%
+2026-06-10T03:24:49.600140 - CHUNK OK | tabla=LyonAsistencias | 8/8 | filas=3501-3502 de 3502 | insertadas=2 | errores_fila=0 | avance=100.0%
+2026-06-10T03:24:49.730175 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-05-05->2025-05-11 | ventana=23/80
+2026-06-10T03:24:53.654992 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-05-05->2025-05-11 | ventana=23/80 | registros=3711 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T03:24:54.588777 - FILTRO | tabla=LyonAsistencias | nuevos=3711 de 3711
+2026-06-10T03:24:54.676261 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T03:24:54.679081 - INSERT | tabla=LyonAsistencias | registros=3711 | chunks=8 | chunk_size=500
+2026-06-10T03:26:50.597872 - CHUNK OK | tabla=LyonAsistencias | 1/8 | filas=1-500 de 3711 | insertadas=500 | errores_fila=0 | avance=13.5%
+2026-06-10T03:28:46.161110 - CHUNK OK | tabla=LyonAsistencias | 2/8 | filas=501-1000 de 3711 | insertadas=500 | errores_fila=0 | avance=26.9%
+2026-06-10T03:30:45.167271 - CHUNK OK | tabla=LyonAsistencias | 3/8 | filas=1001-1500 de 3711 | insertadas=500 | errores_fila=0 | avance=40.4%
+2026-06-10T03:32:51.370918 - CHUNK OK | tabla=LyonAsistencias | 4/8 | filas=1501-2000 de 3711 | insertadas=500 | errores_fila=0 | avance=53.9%
+2026-06-10T03:34:56.781474 - CHUNK OK | tabla=LyonAsistencias | 5/8 | filas=2001-2500 de 3711 | insertadas=500 | errores_fila=0 | avance=67.4%
+2026-06-10T03:36:52.683209 - CHUNK OK | tabla=LyonAsistencias | 6/8 | filas=2501-3000 de 3711 | insertadas=500 | errores_fila=0 | avance=80.8%
+2026-06-10T03:38:49.406272 - CHUNK OK | tabla=LyonAsistencias | 7/8 | filas=3001-3500 de 3711 | insertadas=500 | errores_fila=0 | avance=94.3%
+2026-06-10T03:39:37.949042 - CHUNK OK | tabla=LyonAsistencias | 8/8 | filas=3501-3711 de 3711 | insertadas=211 | errores_fila=0 | avance=100.0%
+2026-06-10T03:39:38.069470 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-05-12->2025-05-18 | ventana=24/80
+2026-06-10T03:39:40.913262 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-05-12->2025-05-18 | ventana=24/80 | registros=3568 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T03:39:41.820768 - FILTRO | tabla=LyonAsistencias | nuevos=3568 de 3568
+2026-06-10T03:39:41.903255 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T03:39:41.906255 - INSERT | tabla=LyonAsistencias | registros=3568 | chunks=8 | chunk_size=500
+2026-06-10T03:41:37.358953 - CHUNK OK | tabla=LyonAsistencias | 1/8 | filas=1-500 de 3568 | insertadas=500 | errores_fila=0 | avance=14.0%
+2026-06-10T03:43:33.238572 - CHUNK OK | tabla=LyonAsistencias | 2/8 | filas=501-1000 de 3568 | insertadas=500 | errores_fila=0 | avance=28.0%
+2026-06-10T03:45:30.701214 - CHUNK OK | tabla=LyonAsistencias | 3/8 | filas=1001-1500 de 3568 | insertadas=500 | errores_fila=0 | avance=42.0%
+2026-06-10T03:47:35.823170 - CHUNK OK | tabla=LyonAsistencias | 4/8 | filas=1501-2000 de 3568 | insertadas=500 | errores_fila=0 | avance=56.1%
+2026-06-10T03:49:40.160886 - CHUNK OK | tabla=LyonAsistencias | 5/8 | filas=2001-2500 de 3568 | insertadas=500 | errores_fila=0 | avance=70.1%
+2026-06-10T03:51:35.680637 - CHUNK OK | tabla=LyonAsistencias | 6/8 | filas=2501-3000 de 3568 | insertadas=500 | errores_fila=0 | avance=84.1%
+2026-06-10T03:53:32.723686 - CHUNK OK | tabla=LyonAsistencias | 7/8 | filas=3001-3500 de 3568 | insertadas=500 | errores_fila=0 | avance=98.1%
+2026-06-10T03:53:48.304578 - CHUNK OK | tabla=LyonAsistencias | 8/8 | filas=3501-3568 de 3568 | insertadas=68 | errores_fila=0 | avance=100.0%
+2026-06-10T03:53:48.427855 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-05-19->2025-05-25 | ventana=25/80
+2026-06-10T03:53:51.578085 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-05-19->2025-05-25 | ventana=25/80 | registros=3429 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T03:53:52.514192 - FILTRO | tabla=LyonAsistencias | nuevos=3429 de 3429
+2026-06-10T03:53:53.000097 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T03:53:53.000097 - INSERT | tabla=LyonAsistencias | registros=3429 | chunks=7 | chunk_size=500
+2026-06-10T03:55:48.270937 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3429 | insertadas=500 | errores_fila=0 | avance=14.6%
+2026-06-10T03:57:45.061709 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3429 | insertadas=500 | errores_fila=0 | avance=29.2%
+2026-06-10T03:59:42.156640 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3429 | insertadas=500 | errores_fila=0 | avance=43.7%
+2026-06-10T04:01:39.218911 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3429 | insertadas=500 | errores_fila=0 | avance=58.3%
+2026-06-10T04:03:34.668264 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3429 | insertadas=500 | errores_fila=0 | avance=72.9%
+2026-06-10T04:05:30.718026 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3429 | insertadas=500 | errores_fila=0 | avance=87.5%
+2026-06-10T04:07:09.809799 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3429 de 3429 | insertadas=429 | errores_fila=0 | avance=100.0%
+2026-06-10T04:07:09.938847 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-05-26->2025-06-01 | ventana=26/80
+2026-06-10T04:07:12.997809 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-05-26->2025-06-01 | ventana=26/80 | registros=2379 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T04:07:14.756337 - FILTRO | tabla=LyonAsistencias | nuevos=2379 de 2379
+2026-06-10T04:07:14.819848 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T04:07:14.836437 - INSERT | tabla=LyonAsistencias | registros=2379 | chunks=5 | chunk_size=500
+2026-06-10T04:09:10.752796 - CHUNK OK | tabla=LyonAsistencias | 1/5 | filas=1-500 de 2379 | insertadas=500 | errores_fila=0 | avance=21.0%
+2026-06-10T04:11:06.425080 - CHUNK OK | tabla=LyonAsistencias | 2/5 | filas=501-1000 de 2379 | insertadas=500 | errores_fila=0 | avance=42.0%
+2026-06-10T04:13:02.013907 - CHUNK OK | tabla=LyonAsistencias | 3/5 | filas=1001-1500 de 2379 | insertadas=500 | errores_fila=0 | avance=63.1%
+2026-06-10T04:14:57.369752 - CHUNK OK | tabla=LyonAsistencias | 4/5 | filas=1501-2000 de 2379 | insertadas=500 | errores_fila=0 | avance=84.1%
+2026-06-10T04:16:25.074548 - CHUNK OK | tabla=LyonAsistencias | 5/5 | filas=2001-2379 de 2379 | insertadas=379 | errores_fila=0 | avance=100.0%
+2026-06-10T04:16:25.189709 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-06-02->2025-06-08 | ventana=27/80
+2026-06-10T04:16:27.667268 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-06-02->2025-06-08 | ventana=27/80 | registros=719 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T04:16:28.537377 - FILTRO | tabla=LyonAsistencias | nuevos=719 de 719
+2026-06-10T04:16:28.566096 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T04:16:28.569114 - INSERT | tabla=LyonAsistencias | registros=719 | chunks=2 | chunk_size=500
+2026-06-10T04:18:26.174232 - CHUNK OK | tabla=LyonAsistencias | 1/2 | filas=1-500 de 719 | insertadas=500 | errores_fila=0 | avance=69.5%
+2026-06-10T04:19:16.712609 - CHUNK OK | tabla=LyonAsistencias | 2/2 | filas=501-719 de 719 | insertadas=219 | errores_fila=0 | avance=100.0%
+2026-06-10T04:19:16.826775 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-06-09->2025-06-15 | ventana=28/80
+2026-06-10T04:19:19.230287 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-06-09->2025-06-15 | ventana=28/80 | registros=903 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T04:19:20.315728 - FILTRO | tabla=LyonAsistencias | nuevos=903 de 903
+2026-06-10T04:19:20.351022 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T04:19:20.354300 - INSERT | tabla=LyonAsistencias | registros=903 | chunks=2 | chunk_size=500
+2026-06-10T04:21:17.048949 - CHUNK OK | tabla=LyonAsistencias | 1/2 | filas=1-500 de 903 | insertadas=500 | errores_fila=0 | avance=55.4%
+2026-06-10T04:22:50.818395 - CHUNK OK | tabla=LyonAsistencias | 2/2 | filas=501-903 de 903 | insertadas=403 | errores_fila=0 | avance=100.0%
+2026-06-10T04:22:50.946077 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-06-16->2025-06-22 | ventana=29/80
+2026-06-10T04:22:53.377579 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-06-16->2025-06-22 | ventana=29/80 | registros=798 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T04:22:54.452168 - FILTRO | tabla=LyonAsistencias | nuevos=798 de 798
+2026-06-10T04:22:54.483002 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T04:22:54.486010 - INSERT | tabla=LyonAsistencias | registros=798 | chunks=2 | chunk_size=500
+2026-06-10T04:24:50.033189 - CHUNK OK | tabla=LyonAsistencias | 1/2 | filas=1-500 de 798 | insertadas=500 | errores_fila=0 | avance=62.7%
+2026-06-10T04:25:59.126248 - CHUNK OK | tabla=LyonAsistencias | 2/2 | filas=501-798 de 798 | insertadas=298 | errores_fila=0 | avance=100.0%
+2026-06-10T04:25:59.252080 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-06-23->2025-06-29 | ventana=30/80
+2026-06-10T04:26:01.755096 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-06-23->2025-06-29 | ventana=30/80 | registros=736 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T04:26:02.835421 - FILTRO | tabla=LyonAsistencias | nuevos=736 de 736
+2026-06-10T04:26:02.868030 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T04:26:02.870220 - INSERT | tabla=LyonAsistencias | registros=736 | chunks=2 | chunk_size=500
+2026-06-10T04:27:59.374470 - CHUNK OK | tabla=LyonAsistencias | 1/2 | filas=1-500 de 736 | insertadas=500 | errores_fila=0 | avance=67.9%
+2026-06-10T04:28:54.215041 - CHUNK OK | tabla=LyonAsistencias | 2/2 | filas=501-736 de 736 | insertadas=236 | errores_fila=0 | avance=100.0%
+2026-06-10T04:28:54.329156 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-06-30->2025-07-06 | ventana=31/80
+2026-06-10T04:28:56.793230 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-06-30->2025-07-06 | ventana=31/80 | registros=1198 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T04:28:58.148914 - FILTRO | tabla=LyonAsistencias | nuevos=1198 de 1198
+2026-06-10T04:28:58.193262 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T04:28:58.197262 - INSERT | tabla=LyonAsistencias | registros=1198 | chunks=3 | chunk_size=500
+2026-06-10T04:30:53.928014 - CHUNK OK | tabla=LyonAsistencias | 1/3 | filas=1-500 de 1198 | insertadas=500 | errores_fila=0 | avance=41.7%
+2026-06-10T04:32:49.235804 - CHUNK OK | tabla=LyonAsistencias | 2/3 | filas=501-1000 de 1198 | insertadas=500 | errores_fila=0 | avance=83.5%
+2026-06-10T04:33:34.806388 - CHUNK OK | tabla=LyonAsistencias | 3/3 | filas=1001-1198 de 1198 | insertadas=198 | errores_fila=0 | avance=100.0%
+2026-06-10T04:33:34.912600 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-07-07->2025-07-13 | ventana=32/80
+2026-06-10T04:33:37.496060 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-07-07->2025-07-13 | ventana=32/80 | registros=1429 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T04:33:38.448274 - FILTRO | tabla=LyonAsistencias | nuevos=1429 de 1429
+2026-06-10T04:33:38.492355 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T04:33:38.495354 - INSERT | tabla=LyonAsistencias | registros=1429 | chunks=3 | chunk_size=500
+2026-06-10T04:35:33.406299 - CHUNK OK | tabla=LyonAsistencias | 1/3 | filas=1-500 de 1429 | insertadas=500 | errores_fila=0 | avance=35.0%
+2026-06-10T04:37:29.124912 - CHUNK OK | tabla=LyonAsistencias | 2/3 | filas=501-1000 de 1429 | insertadas=500 | errores_fila=0 | avance=70.0%
+2026-06-10T04:39:08.208676 - CHUNK OK | tabla=LyonAsistencias | 3/3 | filas=1001-1429 de 1429 | insertadas=429 | errores_fila=0 | avance=100.0%
+2026-06-10T04:39:08.342316 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-07-14->2025-07-20 | ventana=33/80
+2026-06-10T04:39:10.927110 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-07-14->2025-07-20 | ventana=33/80 | registros=1563 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T04:39:11.921382 - FILTRO | tabla=LyonAsistencias | nuevos=1563 de 1563
+2026-06-10T04:39:11.978573 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T04:39:11.982225 - INSERT | tabla=LyonAsistencias | registros=1563 | chunks=4 | chunk_size=500
+2026-06-10T04:41:06.849102 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1563 | insertadas=500 | errores_fila=0 | avance=32.0%
+2026-06-10T04:43:02.030176 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1563 | insertadas=500 | errores_fila=0 | avance=64.0%
+2026-06-10T04:44:57.445090 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1563 | insertadas=500 | errores_fila=0 | avance=96.0%
+2026-06-10T04:45:11.937814 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1563 de 1563 | insertadas=63 | errores_fila=0 | avance=100.0%
+2026-06-10T04:45:12.056872 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-07-21->2025-07-27 | ventana=34/80
+2026-06-10T04:45:14.660530 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-07-21->2025-07-27 | ventana=34/80 | registros=1658 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T04:45:15.747315 - FILTRO | tabla=LyonAsistencias | nuevos=1658 de 1658
+2026-06-10T04:45:15.802302 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T04:45:15.806379 - INSERT | tabla=LyonAsistencias | registros=1658 | chunks=4 | chunk_size=500
+2026-06-10T04:47:10.922430 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1658 | insertadas=500 | errores_fila=0 | avance=30.2%
+2026-06-10T04:49:05.906176 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1658 | insertadas=500 | errores_fila=0 | avance=60.3%
+2026-06-10T04:51:00.904054 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1658 | insertadas=500 | errores_fila=0 | avance=90.5%
+2026-06-10T04:51:37.333306 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1658 de 1658 | insertadas=158 | errores_fila=0 | avance=100.0%
+2026-06-10T04:51:37.456182 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-07-28->2025-08-03 | ventana=35/80
+2026-06-10T04:51:40.161918 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-07-28->2025-08-03 | ventana=35/80 | registros=1699 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T04:51:41.273193 - FILTRO | tabla=LyonAsistencias | nuevos=1699 de 1699
+2026-06-10T04:51:41.311784 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T04:51:41.314760 - INSERT | tabla=LyonAsistencias | registros=1699 | chunks=4 | chunk_size=500
+2026-06-10T04:53:36.519649 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1699 | insertadas=500 | errores_fila=0 | avance=29.4%
+2026-06-10T04:55:32.220214 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1699 | insertadas=500 | errores_fila=0 | avance=58.9%
+2026-06-10T04:57:27.114468 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1699 | insertadas=500 | errores_fila=0 | avance=88.3%
+2026-06-10T04:58:13.268019 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1699 de 1699 | insertadas=199 | errores_fila=0 | avance=100.0%
+2026-06-10T04:58:13.393449 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-08-04->2025-08-10 | ventana=36/80
+2026-06-10T04:58:15.982278 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-08-04->2025-08-10 | ventana=36/80 | registros=1771 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T04:58:17.113991 - FILTRO | tabla=LyonAsistencias | nuevos=1771 de 1771
+2026-06-10T04:58:17.165347 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T04:58:17.167373 - INSERT | tabla=LyonAsistencias | registros=1771 | chunks=4 | chunk_size=500
+2026-06-10T05:00:13.135601 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1771 | insertadas=500 | errores_fila=0 | avance=28.2%
+2026-06-10T05:02:07.990932 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1771 | insertadas=500 | errores_fila=0 | avance=56.5%
+2026-06-10T05:04:03.765689 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1771 | insertadas=500 | errores_fila=0 | avance=84.7%
+2026-06-10T05:05:06.045358 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1771 de 1771 | insertadas=271 | errores_fila=0 | avance=100.0%
+2026-06-10T05:05:06.164588 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-08-11->2025-08-17 | ventana=37/80
+2026-06-10T05:05:10.338582 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-08-11->2025-08-17 | ventana=37/80 | registros=1765 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T05:05:11.450672 - FILTRO | tabla=LyonAsistencias | nuevos=1765 de 1765
+2026-06-10T05:05:11.499920 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T05:05:11.503027 - INSERT | tabla=LyonAsistencias | registros=1765 | chunks=4 | chunk_size=500
+2026-06-10T05:07:06.341338 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1765 | insertadas=500 | errores_fila=0 | avance=28.3%
+2026-06-10T05:09:01.309086 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1765 | insertadas=500 | errores_fila=0 | avance=56.7%
+2026-06-10T05:10:56.344583 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1765 | insertadas=500 | errores_fila=0 | avance=85.0%
+2026-06-10T05:11:57.215454 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1765 de 1765 | insertadas=265 | errores_fila=0 | avance=100.0%
+2026-06-10T05:11:57.335269 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-08-18->2025-08-24 | ventana=38/80
+2026-06-10T05:12:00.241046 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-08-18->2025-08-24 | ventana=38/80 | registros=1843 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T05:12:01.341438 - FILTRO | tabla=LyonAsistencias | nuevos=1843 de 1843
+2026-06-10T05:12:01.394000 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T05:12:01.397856 - INSERT | tabla=LyonAsistencias | registros=1843 | chunks=4 | chunk_size=500
+2026-06-10T05:13:56.378785 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1843 | insertadas=500 | errores_fila=0 | avance=27.1%
+2026-06-10T05:15:51.382185 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1843 | insertadas=500 | errores_fila=0 | avance=54.3%
+2026-06-10T05:17:46.818168 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1843 | insertadas=500 | errores_fila=0 | avance=81.4%
+2026-06-10T05:19:06.912476 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1843 de 1843 | insertadas=343 | errores_fila=0 | avance=100.0%
+2026-06-10T05:19:07.035953 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-08-25->2025-08-31 | ventana=39/80
+2026-06-10T05:19:09.625828 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-08-25->2025-08-31 | ventana=39/80 | registros=1958 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T05:19:10.741336 - FILTRO | tabla=LyonAsistencias | nuevos=1958 de 1958
+2026-06-10T05:19:10.802327 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T05:19:10.805329 - INSERT | tabla=LyonAsistencias | registros=1958 | chunks=4 | chunk_size=500
+2026-06-10T05:21:07.068911 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1958 | insertadas=500 | errores_fila=0 | avance=25.5%
+2026-06-10T05:23:02.625652 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1958 | insertadas=500 | errores_fila=0 | avance=51.1%
+2026-06-10T05:24:57.677911 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1958 | insertadas=500 | errores_fila=0 | avance=76.6%
+2026-06-10T05:26:43.552577 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1958 de 1958 | insertadas=458 | errores_fila=0 | avance=100.0%
+2026-06-10T05:26:43.673608 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-09-01->2025-09-07 | ventana=40/80
+2026-06-10T05:26:46.600665 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-09-01->2025-09-07 | ventana=40/80 | registros=1969 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T05:26:47.739392 - FILTRO | tabla=LyonAsistencias | nuevos=1969 de 1969
+2026-06-10T05:26:47.805759 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T05:26:47.809116 - INSERT | tabla=LyonAsistencias | registros=1969 | chunks=4 | chunk_size=500
+2026-06-10T05:28:43.365115 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1969 | insertadas=500 | errores_fila=0 | avance=25.4%
+2026-06-10T05:30:38.518774 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1969 | insertadas=500 | errores_fila=0 | avance=50.8%
+2026-06-10T05:32:34.267690 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1969 | insertadas=500 | errores_fila=0 | avance=76.2%
+2026-06-10T05:34:22.166135 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1969 de 1969 | insertadas=469 | errores_fila=0 | avance=100.0%
+2026-06-10T05:34:22.284248 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-09-08->2025-09-14 | ventana=41/80
+2026-06-10T05:34:25.017334 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-09-08->2025-09-14 | ventana=41/80 | registros=1968 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T05:34:26.151529 - FILTRO | tabla=LyonAsistencias | nuevos=1968 de 1968
+2026-06-10T05:34:26.210189 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T05:34:26.214175 - INSERT | tabla=LyonAsistencias | registros=1968 | chunks=4 | chunk_size=500
+2026-06-10T05:36:21.928565 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1968 | insertadas=500 | errores_fila=0 | avance=25.4%
+2026-06-10T05:38:18.030967 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1968 | insertadas=500 | errores_fila=0 | avance=50.8%
+2026-06-10T05:40:13.584388 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1968 | insertadas=500 | errores_fila=0 | avance=76.2%
+2026-06-10T05:42:01.720808 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1968 de 1968 | insertadas=468 | errores_fila=0 | avance=100.0%
+2026-06-10T05:42:01.853206 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-09-15->2025-09-21 | ventana=42/80
+2026-06-10T05:42:04.531543 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-09-15->2025-09-21 | ventana=42/80 | registros=1166 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T05:42:05.999340 - FILTRO | tabla=LyonAsistencias | nuevos=1166 de 1166
+2026-06-10T05:42:06.036830 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T05:42:06.039736 - INSERT | tabla=LyonAsistencias | registros=1166 | chunks=3 | chunk_size=500
+2026-06-10T05:44:01.444132 - CHUNK OK | tabla=LyonAsistencias | 1/3 | filas=1-500 de 1166 | insertadas=500 | errores_fila=0 | avance=42.9%
+2026-06-10T05:45:57.301987 - CHUNK OK | tabla=LyonAsistencias | 2/3 | filas=501-1000 de 1166 | insertadas=500 | errores_fila=0 | avance=85.8%
+2026-06-10T05:46:35.359049 - CHUNK OK | tabla=LyonAsistencias | 3/3 | filas=1001-1166 de 1166 | insertadas=166 | errores_fila=0 | avance=100.0%
+2026-06-10T05:46:35.473794 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-09-22->2025-09-28 | ventana=43/80
+2026-06-10T05:46:38.265411 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-09-22->2025-09-28 | ventana=43/80 | registros=1931 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T05:46:39.444265 - FILTRO | tabla=LyonAsistencias | nuevos=1931 de 1931
+2026-06-10T05:46:39.517310 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T05:46:39.520304 - INSERT | tabla=LyonAsistencias | registros=1931 | chunks=4 | chunk_size=500
+2026-06-10T05:48:34.387960 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1931 | insertadas=500 | errores_fila=0 | avance=25.9%
+2026-06-10T05:50:29.268159 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1931 | insertadas=500 | errores_fila=0 | avance=51.8%
+2026-06-10T05:52:24.570324 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1931 | insertadas=500 | errores_fila=0 | avance=77.7%
+2026-06-10T05:54:03.943366 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1931 de 1931 | insertadas=431 | errores_fila=0 | avance=100.0%
+2026-06-10T05:54:04.059328 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-09-29->2025-10-05 | ventana=44/80
+2026-06-10T05:54:06.735585 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-09-29->2025-10-05 | ventana=44/80 | registros=1935 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T05:54:07.799542 - FILTRO | tabla=LyonAsistencias | nuevos=1935 de 1935
+2026-06-10T05:54:07.849496 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T05:54:07.853260 - INSERT | tabla=LyonAsistencias | registros=1935 | chunks=4 | chunk_size=500
+2026-06-10T05:56:02.705240 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1935 | insertadas=500 | errores_fila=0 | avance=25.8%
+2026-06-10T05:57:58.039682 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1935 | insertadas=500 | errores_fila=0 | avance=51.7%
+2026-06-10T05:59:53.217680 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1935 | insertadas=500 | errores_fila=0 | avance=77.5%
+2026-06-10T06:01:35.099824 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1935 de 1935 | insertadas=435 | errores_fila=0 | avance=100.0%
+2026-06-10T06:01:35.217286 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-10-06->2025-10-12 | ventana=45/80
+2026-06-10T06:01:37.795569 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-10-06->2025-10-12 | ventana=45/80 | registros=1864 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T06:01:39.044696 - FILTRO | tabla=LyonAsistencias | nuevos=1864 de 1864
+2026-06-10T06:01:39.094952 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T06:01:39.099058 - INSERT | tabla=LyonAsistencias | registros=1864 | chunks=4 | chunk_size=500
+2026-06-10T06:03:35.027940 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1864 | insertadas=500 | errores_fila=0 | avance=26.8%
+2026-06-10T06:05:31.519698 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1864 | insertadas=500 | errores_fila=0 | avance=53.6%
+2026-06-10T06:07:27.181779 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1864 | insertadas=500 | errores_fila=0 | avance=80.5%
+2026-06-10T06:08:55.127650 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1864 de 1864 | insertadas=364 | errores_fila=0 | avance=100.0%
+2026-06-10T06:08:55.249967 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-10-13->2025-10-19 | ventana=46/80
+2026-06-10T06:08:57.982253 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-10-13->2025-10-19 | ventana=46/80 | registros=1866 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T06:08:59.373301 - FILTRO | tabla=LyonAsistencias | nuevos=1866 de 1866
+2026-06-10T06:08:59.424312 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T06:08:59.426416 - INSERT | tabla=LyonAsistencias | registros=1866 | chunks=4 | chunk_size=500
+2026-06-10T06:10:54.706728 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1866 | insertadas=500 | errores_fila=0 | avance=26.8%
+2026-06-10T06:12:49.663825 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1866 | insertadas=500 | errores_fila=0 | avance=53.6%
+2026-06-10T06:14:44.665880 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1866 | insertadas=500 | errores_fila=0 | avance=80.4%
+2026-06-10T06:16:08.834713 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1866 de 1866 | insertadas=366 | errores_fila=0 | avance=100.0%
+2026-06-10T06:16:08.959179 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-10-20->2025-10-26 | ventana=47/80
+2026-06-10T06:16:11.804792 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-10-20->2025-10-26 | ventana=47/80 | registros=1845 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T06:16:13.400750 - FILTRO | tabla=LyonAsistencias | nuevos=1845 de 1845
+2026-06-10T06:16:13.454339 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T06:16:13.459484 - INSERT | tabla=LyonAsistencias | registros=1845 | chunks=4 | chunk_size=500
+2026-06-10T06:18:09.056121 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1845 | insertadas=500 | errores_fila=0 | avance=27.1%
+2026-06-10T06:20:04.925694 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1845 | insertadas=500 | errores_fila=0 | avance=54.2%
+2026-06-10T06:22:00.851152 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1845 | insertadas=500 | errores_fila=0 | avance=81.3%
+2026-06-10T06:23:20.581265 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1845 de 1845 | insertadas=345 | errores_fila=0 | avance=100.0%
+2026-06-10T06:23:20.703674 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-10-27->2025-11-02 | ventana=48/80
+2026-06-10T06:23:23.373930 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-10-27->2025-11-02 | ventana=48/80 | registros=1788 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T06:23:24.562047 - FILTRO | tabla=LyonAsistencias | nuevos=1788 de 1788
+2026-06-10T06:23:24.623716 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T06:23:24.627708 - INSERT | tabla=LyonAsistencias | registros=1788 | chunks=4 | chunk_size=500
+2026-06-10T06:25:20.402495 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1788 | insertadas=500 | errores_fila=0 | avance=28.0%
+2026-06-10T06:27:15.872940 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1788 | insertadas=500 | errores_fila=0 | avance=55.9%
+2026-06-10T06:29:11.298221 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1788 | insertadas=500 | errores_fila=0 | avance=83.9%
+2026-06-10T06:30:17.679147 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1788 de 1788 | insertadas=288 | errores_fila=0 | avance=100.0%
+2026-06-10T06:30:17.805024 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-11-03->2025-11-09 | ventana=49/80
+2026-06-10T06:30:20.569609 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-11-03->2025-11-09 | ventana=49/80 | registros=1917 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T06:30:21.732524 - FILTRO | tabla=LyonAsistencias | nuevos=1917 de 1917
+2026-06-10T06:30:21.790365 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T06:30:21.793365 - INSERT | tabla=LyonAsistencias | registros=1917 | chunks=4 | chunk_size=500
+2026-06-10T06:32:19.285092 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1917 | insertadas=500 | errores_fila=0 | avance=26.1%
+2026-06-10T06:34:14.377668 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1917 | insertadas=500 | errores_fila=0 | avance=52.2%
+2026-06-10T06:36:10.142505 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1917 | insertadas=500 | errores_fila=0 | avance=78.2%
+2026-06-10T06:37:45.994905 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1917 de 1917 | insertadas=417 | errores_fila=0 | avance=100.0%
+2026-06-10T06:37:46.115423 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-11-10->2025-11-16 | ventana=50/80
+2026-06-10T06:37:48.737591 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-11-10->2025-11-16 | ventana=50/80 | registros=1990 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T06:37:49.902348 - FILTRO | tabla=LyonAsistencias | nuevos=1990 de 1990
+2026-06-10T06:37:49.957823 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T06:37:49.961753 - INSERT | tabla=LyonAsistencias | registros=1990 | chunks=4 | chunk_size=500
+2026-06-10T06:39:45.706192 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1990 | insertadas=500 | errores_fila=0 | avance=25.1%
+2026-06-10T06:41:40.534068 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1990 | insertadas=500 | errores_fila=0 | avance=50.3%
+2026-06-10T06:43:35.439869 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1990 | insertadas=500 | errores_fila=0 | avance=75.4%
+2026-06-10T06:45:28.102403 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1990 de 1990 | insertadas=490 | errores_fila=0 | avance=100.0%
+2026-06-10T06:45:28.227803 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-11-17->2025-11-23 | ventana=51/80
+2026-06-10T06:45:30.931607 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-11-17->2025-11-23 | ventana=51/80 | registros=1899 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T06:45:32.199261 - FILTRO | tabla=LyonAsistencias | nuevos=1899 de 1899
+2026-06-10T06:45:32.254531 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T06:45:32.258401 - INSERT | tabla=LyonAsistencias | registros=1899 | chunks=4 | chunk_size=500
+2026-06-10T06:47:27.984156 - CHUNK OK | tabla=LyonAsistencias | 1/4 | filas=1-500 de 1899 | insertadas=500 | errores_fila=0 | avance=26.3%
+2026-06-10T06:49:22.907508 - CHUNK OK | tabla=LyonAsistencias | 2/4 | filas=501-1000 de 1899 | insertadas=500 | errores_fila=0 | avance=52.7%
+2026-06-10T06:51:17.954751 - CHUNK OK | tabla=LyonAsistencias | 3/4 | filas=1001-1500 de 1899 | insertadas=500 | errores_fila=0 | avance=79.0%
+2026-06-10T06:52:50.068427 - CHUNK OK | tabla=LyonAsistencias | 4/4 | filas=1501-1899 de 1899 | insertadas=399 | errores_fila=0 | avance=100.0%
+2026-06-10T06:52:50.195707 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-11-24->2025-11-30 | ventana=52/80
+2026-06-10T06:52:53.249713 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-11-24->2025-11-30 | ventana=52/80 | registros=3051 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T06:52:54.505822 - FILTRO | tabla=LyonAsistencias | nuevos=3051 de 3051
+2026-06-10T06:52:54.588327 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T06:52:54.591357 - INSERT | tabla=LyonAsistencias | registros=3051 | chunks=7 | chunk_size=500
+2026-06-10T06:54:49.416243 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3051 | insertadas=500 | errores_fila=0 | avance=16.4%
+2026-06-10T06:56:44.950384 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3051 | insertadas=500 | errores_fila=0 | avance=32.8%
+2026-06-10T06:58:40.235244 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3051 | insertadas=500 | errores_fila=0 | avance=49.2%
+2026-06-10T07:00:35.829093 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3051 | insertadas=500 | errores_fila=0 | avance=65.6%
+2026-06-10T07:02:31.228463 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3051 | insertadas=500 | errores_fila=0 | avance=81.9%
+2026-06-10T07:04:26.330262 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3051 | insertadas=500 | errores_fila=0 | avance=98.3%
+2026-06-10T07:04:38.375816 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3051 de 3051 | insertadas=51 | errores_fila=0 | avance=100.0%
+2026-06-10T07:04:38.502517 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-12-01->2025-12-07 | ventana=53/80
+2026-06-10T07:04:41.516505 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-12-01->2025-12-07 | ventana=53/80 | registros=3434 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T07:04:42.710007 - FILTRO | tabla=LyonAsistencias | nuevos=3434 de 3434
+2026-06-10T07:04:42.802829 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T07:04:42.804952 - INSERT | tabla=LyonAsistencias | registros=3434 | chunks=7 | chunk_size=500
+2026-06-10T07:06:38.263490 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3434 | insertadas=500 | errores_fila=0 | avance=14.6%
+2026-06-10T07:08:34.952765 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3434 | insertadas=500 | errores_fila=0 | avance=29.1%
+2026-06-10T07:10:29.793776 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3434 | insertadas=500 | errores_fila=0 | avance=43.7%
+2026-06-10T07:12:25.766766 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3434 | insertadas=500 | errores_fila=0 | avance=58.2%
+2026-06-10T07:14:20.842254 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3434 | insertadas=500 | errores_fila=0 | avance=72.8%
+2026-06-10T07:16:16.343139 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3434 | insertadas=500 | errores_fila=0 | avance=87.4%
+2026-06-10T07:17:56.536597 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3434 de 3434 | insertadas=434 | errores_fila=0 | avance=100.0%
+2026-06-10T07:17:56.658137 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-12-08->2025-12-14 | ventana=54/80
+2026-06-10T07:17:59.719306 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-12-08->2025-12-14 | ventana=54/80 | registros=3468 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T07:18:00.954027 - FILTRO | tabla=LyonAsistencias | nuevos=3468 de 3468
+2026-06-10T07:18:01.038124 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T07:18:01.041133 - INSERT | tabla=LyonAsistencias | registros=3468 | chunks=7 | chunk_size=500
+2026-06-10T07:19:56.268456 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3468 | insertadas=500 | errores_fila=0 | avance=14.4%
+2026-06-10T07:21:51.231830 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3468 | insertadas=500 | errores_fila=0 | avance=28.8%
+2026-06-10T07:23:46.734880 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3468 | insertadas=500 | errores_fila=0 | avance=43.3%
+2026-06-10T07:25:41.716037 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3468 | insertadas=500 | errores_fila=0 | avance=57.7%
+2026-06-10T07:27:36.915690 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3468 | insertadas=500 | errores_fila=0 | avance=72.1%
+2026-06-10T07:29:32.465061 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3468 | insertadas=500 | errores_fila=0 | avance=86.5%
+2026-06-10T07:31:20.294035 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3468 de 3468 | insertadas=468 | errores_fila=0 | avance=100.0%
+2026-06-10T07:31:20.410332 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-12-15->2025-12-21 | ventana=55/80
+2026-06-10T07:31:23.653934 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-12-15->2025-12-21 | ventana=55/80 | registros=3494 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T07:31:25.039564 - FILTRO | tabla=LyonAsistencias | nuevos=3494 de 3494
+2026-06-10T07:31:25.124419 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T07:31:25.127379 - INSERT | tabla=LyonAsistencias | registros=3494 | chunks=7 | chunk_size=500
+2026-06-10T07:33:19.977063 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3494 | insertadas=500 | errores_fila=0 | avance=14.3%
+2026-06-10T07:35:14.877508 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3494 | insertadas=500 | errores_fila=0 | avance=28.6%
+2026-06-10T07:37:10.727320 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3494 | insertadas=500 | errores_fila=0 | avance=42.9%
+2026-06-10T07:39:05.985462 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3494 | insertadas=500 | errores_fila=0 | avance=57.2%
+2026-06-10T07:41:01.983197 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3494 | insertadas=500 | errores_fila=0 | avance=71.6%
+2026-06-10T07:42:56.933821 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3494 | insertadas=500 | errores_fila=0 | avance=85.9%
+2026-06-10T07:44:51.795884 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3494 de 3494 | insertadas=494 | errores_fila=0 | avance=100.0%
+2026-06-10T07:44:51.915292 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-12-22->2025-12-28 | ventana=56/80
+2026-06-10T07:44:54.867369 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-12-22->2025-12-28 | ventana=56/80 | registros=3404 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T07:44:56.243912 - FILTRO | tabla=LyonAsistencias | nuevos=3404 de 3404
+2026-06-10T07:44:56.322054 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T07:44:56.327447 - INSERT | tabla=LyonAsistencias | registros=3404 | chunks=7 | chunk_size=500
+2026-06-10T07:46:51.706437 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3404 | insertadas=500 | errores_fila=0 | avance=14.7%
+2026-06-10T07:48:46.396857 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3404 | insertadas=500 | errores_fila=0 | avance=29.4%
+2026-06-10T07:50:41.835264 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3404 | insertadas=500 | errores_fila=0 | avance=44.1%
+2026-06-10T07:52:37.269661 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3404 | insertadas=500 | errores_fila=0 | avance=58.8%
+2026-06-10T07:54:32.636431 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3404 | insertadas=500 | errores_fila=0 | avance=73.4%
+2026-06-10T07:56:28.609310 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3404 | insertadas=500 | errores_fila=0 | avance=88.1%
+2026-06-10T07:58:01.658641 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3404 de 3404 | insertadas=404 | errores_fila=0 | avance=100.0%
+2026-06-10T07:58:01.782458 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-12-29->2026-01-04 | ventana=57/80
+2026-06-10T07:58:05.431101 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2025-12-29->2026-01-04 | ventana=57/80 | registros=3344 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T07:58:06.913201 - FILTRO | tabla=LyonAsistencias | nuevos=3344 de 3344
+2026-06-10T07:58:06.991862 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T07:58:06.993883 - INSERT | tabla=LyonAsistencias | registros=3344 | chunks=7 | chunk_size=500
+2026-06-10T08:00:02.687000 - CHUNK OK | tabla=LyonAsistencias | 1/7 | filas=1-500 de 3344 | insertadas=500 | errores_fila=0 | avance=15.0%
+2026-06-10T08:02:01.714511 - CHUNK OK | tabla=LyonAsistencias | 2/7 | filas=501-1000 de 3344 | insertadas=500 | errores_fila=0 | avance=29.9%
+2026-06-10T08:03:57.562210 - CHUNK OK | tabla=LyonAsistencias | 3/7 | filas=1001-1500 de 3344 | insertadas=500 | errores_fila=0 | avance=44.9%
+2026-06-10T08:05:54.180307 - CHUNK OK | tabla=LyonAsistencias | 4/7 | filas=1501-2000 de 3344 | insertadas=500 | errores_fila=0 | avance=59.8%
+2026-06-10T08:07:49.978687 - CHUNK OK | tabla=LyonAsistencias | 5/7 | filas=2001-2500 de 3344 | insertadas=500 | errores_fila=0 | avance=74.8%
+2026-06-10T08:09:45.003878 - CHUNK OK | tabla=LyonAsistencias | 6/7 | filas=2501-3000 de 3344 | insertadas=500 | errores_fila=0 | avance=89.7%
+2026-06-10T08:11:04.180397 - CHUNK OK | tabla=LyonAsistencias | 7/7 | filas=3001-3344 de 3344 | insertadas=344 | errores_fila=0 | avance=100.0%
+2026-06-10T08:11:04.289375 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2026-01-05->2026-01-11 | ventana=58/80
+2026-06-10T08:11:07.170262 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2026-01-05->2026-01-11 | ventana=58/80 | registros=3580 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T08:11:08.562250 - FILTRO | tabla=LyonAsistencias | nuevos=3580 de 3580
+2026-06-10T08:11:08.674380 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T08:11:08.674380 - INSERT | tabla=LyonAsistencias | registros=3580 | chunks=8 | chunk_size=500
+2026-06-10T08:13:04.166158 - CHUNK OK | tabla=LyonAsistencias | 1/8 | filas=1-500 de 3580 | insertadas=500 | errores_fila=0 | avance=14.0%
+2026-06-10T08:15:00.817863 - CHUNK OK | tabla=LyonAsistencias | 2/8 | filas=501-1000 de 3580 | insertadas=500 | errores_fila=0 | avance=27.9%
+2026-06-10T08:16:56.266377 - CHUNK OK | tabla=LyonAsistencias | 3/8 | filas=1001-1500 de 3580 | insertadas=500 | errores_fila=0 | avance=41.9%
+2026-06-10T08:18:52.376952 - CHUNK OK | tabla=LyonAsistencias | 4/8 | filas=1501-2000 de 3580 | insertadas=500 | errores_fila=0 | avance=55.9%
+2026-06-10T08:20:48.421587 - CHUNK OK | tabla=LyonAsistencias | 5/8 | filas=2001-2500 de 3580 | insertadas=500 | errores_fila=0 | avance=69.8%
+2026-06-10T08:22:44.657340 - CHUNK OK | tabla=LyonAsistencias | 6/8 | filas=2501-3000 de 3580 | insertadas=500 | errores_fila=0 | avance=83.8%
+2026-06-10T08:24:40.739022 - CHUNK OK | tabla=LyonAsistencias | 7/8 | filas=3001-3500 de 3580 | insertadas=500 | errores_fila=0 | avance=97.8%
+2026-06-10T08:24:59.090790 - CHUNK OK | tabla=LyonAsistencias | 8/8 | filas=3501-3580 de 3580 | insertadas=80 | errores_fila=0 | avance=100.0%
+2026-06-10T08:24:59.218252 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2026-01-12->2026-01-18 | ventana=59/80
+2026-06-10T08:25:02.401896 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2026-01-12->2026-01-18 | ventana=59/80 | registros=3666 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T08:25:03.639557 - FILTRO | tabla=LyonAsistencias | nuevos=3666 de 3666
+2026-06-10T08:25:03.738588 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T08:25:03.738588 - INSERT | tabla=LyonAsistencias | registros=3666 | chunks=8 | chunk_size=500
+2026-06-10T08:26:59.005844 - CHUNK OK | tabla=LyonAsistencias | 1/8 | filas=1-500 de 3666 | insertadas=500 | errores_fila=0 | avance=13.6%
+2026-06-10T08:28:54.880973 - CHUNK OK | tabla=LyonAsistencias | 2/8 | filas=501-1000 de 3666 | insertadas=500 | errores_fila=0 | avance=27.3%
+2026-06-10T08:30:50.953407 - CHUNK OK | tabla=LyonAsistencias | 3/8 | filas=1001-1500 de 3666 | insertadas=500 | errores_fila=0 | avance=40.9%
+2026-06-10T08:32:47.478665 - CHUNK OK | tabla=LyonAsistencias | 4/8 | filas=1501-2000 de 3666 | insertadas=500 | errores_fila=0 | avance=54.6%
+2026-06-10T08:34:43.086892 - CHUNK OK | tabla=LyonAsistencias | 5/8 | filas=2001-2500 de 3666 | insertadas=500 | errores_fila=0 | avance=68.2%
+2026-06-10T08:36:39.694657 - CHUNK OK | tabla=LyonAsistencias | 6/8 | filas=2501-3000 de 3666 | insertadas=500 | errores_fila=0 | avance=81.8%
+2026-06-10T08:38:38.766117 - CHUNK OK | tabla=LyonAsistencias | 7/8 | filas=3001-3500 de 3666 | insertadas=500 | errores_fila=0 | avance=95.5%
+2026-06-10T08:39:17.720928 - CHUNK OK | tabla=LyonAsistencias | 8/8 | filas=3501-3666 de 3666 | insertadas=166 | errores_fila=0 | avance=100.0%
+2026-06-10T08:39:17.848279 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2026-01-19->2026-01-25 | ventana=60/80
+2026-06-10T08:39:21.008806 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2026-01-19->2026-01-25 | ventana=60/80 | registros=3695 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T08:39:22.243321 - FILTRO | tabla=LyonAsistencias | nuevos=3695 de 3695
+2026-06-10T08:39:22.337601 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T08:39:22.340913 - INSERT | tabla=LyonAsistencias | registros=3695 | chunks=8 | chunk_size=500
+2026-06-10T08:41:17.965808 - CHUNK OK | tabla=LyonAsistencias | 1/8 | filas=1-500 de 3695 | insertadas=500 | errores_fila=0 | avance=13.5%
+2026-06-10T08:43:13.293487 - CHUNK OK | tabla=LyonAsistencias | 2/8 | filas=501-1000 de 3695 | insertadas=500 | errores_fila=0 | avance=27.1%
+2026-06-10T08:45:08.900299 - CHUNK OK | tabla=LyonAsistencias | 3/8 | filas=1001-1500 de 3695 | insertadas=500 | errores_fila=0 | avance=40.6%
+2026-06-10T08:47:05.911687 - CHUNK OK | tabla=LyonAsistencias | 4/8 | filas=1501-2000 de 3695 | insertadas=500 | errores_fila=0 | avance=54.1%
+2026-06-10T08:49:02.045370 - CHUNK OK | tabla=LyonAsistencias | 5/8 | filas=2001-2500 de 3695 | insertadas=500 | errores_fila=0 | avance=67.7%
+2026-06-10T08:50:57.822989 - CHUNK OK | tabla=LyonAsistencias | 6/8 | filas=2501-3000 de 3695 | insertadas=500 | errores_fila=0 | avance=81.2%
+2026-06-10T08:52:55.497335 - CHUNK OK | tabla=LyonAsistencias | 7/8 | filas=3001-3500 de 3695 | insertadas=500 | errores_fila=0 | avance=94.7%
+2026-06-10T08:53:41.293104 - CHUNK OK | tabla=LyonAsistencias | 8/8 | filas=3501-3695 de 3695 | insertadas=195 | errores_fila=0 | avance=100.0%
+2026-06-10T08:53:41.410686 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2026-01-26->2026-02-01 | ventana=61/80
+2026-06-10T08:53:45.251268 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2026-01-26->2026-02-01 | ventana=61/80 | registros=3720 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T08:53:46.687326 - FILTRO | tabla=LyonAsistencias | nuevos=3720 de 3720
+2026-06-10T08:53:46.762996 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T08:53:46.762996 - INSERT | tabla=LyonAsistencias | registros=3720 | chunks=8 | chunk_size=500
+2026-06-10T08:55:42.600010 - CHUNK OK | tabla=LyonAsistencias | 1/8 | filas=1-500 de 3720 | insertadas=500 | errores_fila=0 | avance=13.4%
+2026-06-10T08:57:38.236634 - CHUNK OK | tabla=LyonAsistencias | 2/8 | filas=501-1000 de 3720 | insertadas=500 | errores_fila=0 | avance=26.9%
+2026-06-10T08:59:34.160284 - CHUNK OK | tabla=LyonAsistencias | 3/8 | filas=1001-1500 de 3720 | insertadas=500 | errores_fila=0 | avance=40.3%
+2026-06-10T09:01:29.790157 - CHUNK OK | tabla=LyonAsistencias | 4/8 | filas=1501-2000 de 3720 | insertadas=500 | errores_fila=0 | avance=53.8%
+2026-06-10T09:03:26.128634 - CHUNK OK | tabla=LyonAsistencias | 5/8 | filas=2001-2500 de 3720 | insertadas=500 | errores_fila=0 | avance=67.2%
+2026-06-10T09:05:21.615410 - CHUNK OK | tabla=LyonAsistencias | 6/8 | filas=2501-3000 de 3720 | insertadas=500 | errores_fila=0 | avance=80.6%
+2026-06-10T09:07:17.882268 - CHUNK OK | tabla=LyonAsistencias | 7/8 | filas=3001-3500 de 3720 | insertadas=500 | errores_fila=0 | avance=94.1%
+2026-06-10T09:08:08.773951 - CHUNK OK | tabla=LyonAsistencias | 8/8 | filas=3501-3720 de 3720 | insertadas=220 | errores_fila=0 | avance=100.0%
+2026-06-10T09:08:08.896461 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2026-02-02->2026-02-08 | ventana=62/80
+2026-06-10T09:08:11.825740 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2026-02-02->2026-02-08 | ventana=62/80 | registros=3614 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T09:08:13.468069 - FILTRO | tabla=LyonAsistencias | nuevos=3614 de 3614
+2026-06-10T09:08:13.543892 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T09:08:13.557981 - INSERT | tabla=LyonAsistencias | registros=3614 | chunks=8 | chunk_size=500
+2026-06-10T09:10:09.421710 - CHUNK OK | tabla=LyonAsistencias | 1/8 | filas=1-500 de 3614 | insertadas=500 | errores_fila=0 | avance=13.8%
+2026-06-10T09:12:06.284136 - CHUNK OK | tabla=LyonAsistencias | 2/8 | filas=501-1000 de 3614 | insertadas=500 | errores_fila=0 | avance=27.7%
+2026-06-10T09:14:02.171804 - CHUNK OK | tabla=LyonAsistencias | 3/8 | filas=1001-1500 de 3614 | insertadas=500 | errores_fila=0 | avance=41.5%
+2026-06-10T09:15:57.582150 - CHUNK OK | tabla=LyonAsistencias | 4/8 | filas=1501-2000 de 3614 | insertadas=500 | errores_fila=0 | avance=55.3%
+2026-06-10T09:17:53.641603 - CHUNK OK | tabla=LyonAsistencias | 5/8 | filas=2001-2500 de 3614 | insertadas=500 | errores_fila=0 | avance=69.2%
+2026-06-10T09:19:49.012215 - CHUNK OK | tabla=LyonAsistencias | 6/8 | filas=2501-3000 de 3614 | insertadas=500 | errores_fila=0 | avance=83.0%
+2026-06-10T09:21:44.055391 - CHUNK OK | tabla=LyonAsistencias | 7/8 | filas=3001-3500 de 3614 | insertadas=500 | errores_fila=0 | avance=96.8%
+2026-06-10T09:22:10.399824 - CHUNK OK | tabla=LyonAsistencias | 8/8 | filas=3501-3614 de 3614 | insertadas=114 | errores_fila=0 | avance=100.0%
+2026-06-10T09:22:10.522686 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2026-02-09->2026-02-15 | ventana=63/80
+2026-06-10T09:22:14.381322 - RESPONSE | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2026-02-09->2026-02-15 | ventana=63/80 | registros=3642 | columnas=Id, BusinessNameId, Date, WeekYear, EmployeeId, Employee, DivisionId, Division...
+2026-06-10T09:22:15.867793 - FILTRO | tabla=LyonAsistencias | nuevos=3642 de 3642
+2026-06-10T09:22:15.937420 - SCHEMA | tabla=LyonAsistencias | columnas_insert=17 | columnas_sql=17
+2026-06-10T09:22:15.953406 - INSERT | tabla=LyonAsistencias | registros=3642 | chunks=8 | chunk_size=500
+2026-06-10T09:24:11.732497 - CHUNK OK | tabla=LyonAsistencias | 1/8 | filas=1-500 de 3642 | insertadas=500 | errores_fila=0 | avance=13.7%
+2026-06-10T09:26:07.725146 - CHUNK OK | tabla=LyonAsistencias | 2/8 | filas=501-1000 de 3642 | insertadas=500 | errores_fila=0 | avance=27.5%
+2026-06-10T09:28:03.323004 - CHUNK OK | tabla=LyonAsistencias | 3/8 | filas=1001-1500 de 3642 | insertadas=500 | errores_fila=0 | avance=41.2%
+2026-06-10T09:30:00.148802 - CHUNK OK | tabla=LyonAsistencias | 4/8 | filas=1501-2000 de 3642 | insertadas=500 | errores_fila=0 | avance=54.9%
+2026-06-10T09:32:07.253678 - ROW ERROR | tabla=LyonAsistencias | fila_lote=278 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]TCP Provider: Se ha forzado la interrupción de una conexión existente por el host remoto.\r\n (10054) (SQLEndTran); [08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (10054)')
+2026-06-10T09:32:07.520702 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=278 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11717609022026, 6, 1, N'2026-09-02 00:00:00', 17176, N'VPI', N'Raymundo Ponce Mendez', 1000, N'Clarificacion', N'Calero', NULL, N'Turno...
+2026-06-10T09:32:07.745793 - ROW ERROR | tabla=LyonAsistencias | fila_lote=279 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:32:07.849370 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=279 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11970412022026, 7, 1, N'2026-12-02 00:00:00', 19704, N'VPAF', N'Juan Israel Castro Quevedo', 2000, N'Almacen', N'Peon De Almacen Por Di...
+2026-06-10T09:32:08.264614 - ROW ERROR | tabla=LyonAsistencias | fila_lote=280 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:32:08.490593 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=280 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11940211022026, 7, 1, N'2026-11-02 00:00:00', 19402, N'VPC', N'Francisco Javier Castro Ortiz', 3000, N'Bodega De Azucar', N'Estibador',...
+2026-06-10T09:32:10.157953 - ROW ERROR | tabla=LyonAsistencias | fila_lote=281 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:56:34.597862 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=281 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11957211022026, 7, 1, N'2026-11-02 00:00:00', 19572, N'VPI', N'Jose Pedro Ortuño Cruz', 1000, N'Extraccion Y Molinos', N'Bombero De Jug...
+2026-06-10T09:56:34.769202 - ROW ERROR | tabla=LyonAsistencias | fila_lote=282 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:56:34.823111 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=282 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11790410022026, 7, 1, N'2026-10-02 00:00:00', 17904, N'VPI', N'Jesus Castro Garcia', 1000, N'Extraccion Y Molinos', N'Mecanico De Molin...
+2026-06-10T09:56:35.195296 - CHUNK OK | tabla=LyonAsistencias | 5/8 | filas=2001-2500 de 3642 | insertadas=277 | errores_fila=223 | avance=68.6%
+2026-06-10T09:56:35.197239 - ROW ERROR | tabla=LyonAsistencias | fila_lote=1 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:56:35.298363 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=1 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11943510022026, 7, 1, N'2026-10-02 00:00:00', 19435, N'VPI', N'Gilberto Barrientos Landaverde', 1000, N'Cristalizacion', N'Operador Cri...
+2026-06-10T09:56:35.320966 - ROW ERROR | tabla=LyonAsistencias | fila_lote=2 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:56:35.375951 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=2 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11951613022026, 7, 1, NULL, 19516, N'VPI', N'Juan Pablo Reyes Castillo', 1000, N'Servicios Generales', N'Bombero De Area 2', NULL, N'Tu...
+2026-06-10T09:56:35.416077 - ROW ERROR | tabla=LyonAsistencias | fila_lote=3 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:56:35.492853 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=3 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11754414022026, 7, 1, NULL, 17544, N'VPI', N'Roberto Salas Castillo', 1000, N'Mantenimiento', N'Mecanico De Mantto De 2da', NULL, N'Tur...
+2026-06-10T09:56:35.549413 - ROW ERROR | tabla=LyonAsistencias | fila_lote=4 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:56:35.607712 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=4 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11728515022026, 7, 1, NULL, 17285, N'VPI', N'Miguel Antonio De Santiago Carreon', 1000, N'Extraccion Y Molinos', N'Mecanico De Molinos ...
+2026-06-10T09:56:35.630658 - ROW ERROR | tabla=LyonAsistencias | fila_lote=5 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:56:35.653231 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=5 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11950515022026, 7, 1, NULL, 19505, N'VPI', N'Josue Sanchez Nieto', 1000, N'Calderas', N'Mecanico De Calderas De 2da', NULL, N'Turno 2',...
+2026-06-10T09:56:35.853348 - CHUNK ERROR | tabla=LyonAsistencias | 6/8 | sin filas insertadas | errores_fila=500
+2026-06-10T09:56:35.888738 - ROW ERROR | tabla=LyonAsistencias | fila_lote=1 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:56:35.909287 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=1 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11970413022026, 7, 1, NULL, 19704, N'VPAF', N'Juan Israel Castro Quevedo', 2000, N'Almacen', N'Peon De Almacen Por Dia', N'Requisicion ...
+2026-06-10T09:56:35.942853 - ROW ERROR | tabla=LyonAsistencias | fila_lote=2 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:56:35.942853 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=2 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11770415022026, 7, 1, NULL, 17704, N'VPC', N'Julian Gutierrez Perez', 3000, N'Bodega De Azucar', N'Estibador', NULL, N'Turno 2', N'Domi...
+2026-06-10T09:56:35.969086 - ROW ERROR | tabla=LyonAsistencias | fila_lote=3 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:56:35.971151 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=3 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11903615022026, 7, 1, NULL, 19036, N'VPC', N'Victor Hugo Espinoza Villalon', 3000, N'Bodega De Azucar', N'Estibador', NULL, N'Turno 2',...
+2026-06-10T09:56:36.002566 - ROW ERROR | tabla=LyonAsistencias | fila_lote=4 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:56:36.043758 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=4 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11949413022026, 7, 1, NULL, 19494, N'VPI', N'Ramon Rodriguez Hernandez', 1000, N'Mantenimiento', N'Categoria Generica', N'Requisicion E...
+2026-06-10T09:56:36.069340 - ROW ERROR | tabla=LyonAsistencias | fila_lote=5 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:56:36.082658 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=5 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11749815022026, 7, 1, NULL, 17498, N'VPI', N'Amado Camacho Flores', 1000, N'Calderas', N'Operador De Turbinas De Calder', NULL, N'Turno...
+2026-06-10T09:56:36.215521 - CHUNK ERROR | tabla=LyonAsistencias | 7/8 | sin filas insertadas | errores_fila=500
+2026-06-10T09:56:36.231704 - ROW ERROR | tabla=LyonAsistencias | fila_lote=1 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:56:36.239937 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=1 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11970709022026, 6, 1, N'2026-09-02 00:00:00', 19707, N'VPI', N'Juan Arturo Sosa De Santiago', 1000, N'Batey', N'Junta Caña', NULL, N'Tu...
+2026-06-10T09:56:36.257690 - ROW ERROR | tabla=LyonAsistencias | fila_lote=2 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:56:36.270297 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=2 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11739911022026, 7, 1, N'2026-11-02 00:00:00', 17399, N'VPI', N'Mariano Barcenas De Santiago', 1000, N'Centrifugado', N'Mecanico De Cent...
+2026-06-10T09:56:36.273000 - ROW ERROR | tabla=LyonAsistencias | fila_lote=3 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:56:36.281030 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=3 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11902813022026, 7, 1, NULL, 19028, N'VPI', N'Jose Manuel Palomo Fuentes', 1000, N'Evaporacion', N'Limpiador De Fluxeria', NULL, N'Turno...
+2026-06-10T09:56:36.302618 - ROW ERROR | tabla=LyonAsistencias | fila_lote=4 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:56:36.337854 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=4 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11777910022026, 7, 1, N'2026-10-02 00:00:00', 17779, N'VPC', N'Noe Zuñiga Capetillo', 3000, N'Bodega De Azucar', N'Remontero', N'Requis...
+2026-06-10T09:56:36.339918 - ROW ERROR | tabla=LyonAsistencias | fila_lote=5 | error=('08S01', '[08S01] [Microsoft][ODBC Driver 17 for SQL Server]Communication link failure (0) (SQLExecDirectW)')
+2026-06-10T09:56:36.358507 - SQL MUESTRA | tabla=LyonAsistencias | fila_lote=5 | INSERT INTO [dbo].[LyonAsistencias] ([Id], [WeekYear], [BusinessNameId], [Date], [EmployeeId], [Division], [Employee], [DivisionId], [Department], [Category], [Justification], [Schedule], [DayType], [StaffTemplate], [Manager], [BaseSalary], [TemplateType]) VALUES (11753115022026, 7, 1, NULL, 17531, N'VPI', N'Sergio Osornio Paredes', 1000, N'Centrifugado', N'Operador De Centrifugas Ciclic', NULL, N...
+2026-06-10T09:56:36.391614 - CHUNK ERROR | tabla=LyonAsistencias | 8/8 | sin filas insertadas | errores_fila=142
+2026-06-10T09:56:36.444363 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | fechas=2026-02-16->2026-02-22 | ventana=64/80
+2026-06-10T09:56:36.471487 - ERROR REQUEST | tabla=LyonAsistencias | business=1 | cycle=23 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Assistance?id=1&startDate=2026-02-16&endDate=2026-02-22&employeeId=0&BusinessNameId=1 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:36.489153 - REQUEST | tabla=Variables | business=1 | cycle=23
+2026-06-10T09:56:36.520816 - ERROR REQUEST | tabla=Variables | business=1 | cycle=23 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Variable?id=1&cycleId=23&BusinessNameId=1&cycleId=23 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:36.546477 - REQUEST | tabla=Jornadas | business=1 | cycle=23
+2026-06-10T09:56:36.598775 - ERROR REQUEST | tabla=Jornadas | business=1 | cycle=23 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/ExtraTaskCategory?id=1&cycleId=23&BusinessNameId=1&cycleId=23 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:36.602648 - REQUEST | tabla=Semanas | business=1 | cycle=23
+2026-06-10T09:56:36.622646 - ERROR REQUEST | tabla=Semanas | business=1 | cycle=23 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Week?id=1&cycleId=23&BusinessNameId=1&cycleId=23 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:36.630846 - REQUEST | tabla=Ciclos | business=1 | cycle=23
+2026-06-10T09:56:36.654274 - ERROR REQUEST | tabla=Ciclos | business=1 | cycle=23 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Cycle?id=1&BusinessNameId=1 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:36.670524 - REQUEST | tabla=Departamentos | business=1 | cycle=23
+2026-06-10T09:56:36.686018 - ERROR REQUEST | tabla=Departamentos | business=1 | cycle=23 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Department?id=1&BusinessNameId=1 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:36.697467 - CYCLE | business=1 | cycle=24
+2026-06-10T09:56:36.706924 - PLAN | tabla=LyonAsistencias | business=1 | cycle=24 | fechas=2024-12-02->2026-06-09 | ventanas=80 | dias_por_ventana=7
+2026-06-10T09:56:36.710305 - REQUEST | tabla=LyonAsistencias | business=1 | cycle=24 | fechas=2024-12-02->2024-12-08 | ventana=1/80
+2026-06-10T09:56:36.727065 - ERROR REQUEST | tabla=LyonAsistencias | business=1 | cycle=24 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Assistance?id=1&startDate=2024-12-02&endDate=2024-12-08&employeeId=0&BusinessNameId=1 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:36.733819 - REQUEST | tabla=Variables | business=1 | cycle=24
+2026-06-10T09:56:36.764177 - ERROR REQUEST | tabla=Variables | business=1 | cycle=24 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Variable?id=1&cycleId=24&BusinessNameId=1&cycleId=24 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:36.773194 - REQUEST | tabla=Jornadas | business=1 | cycle=24
+2026-06-10T09:56:36.793658 - ERROR REQUEST | tabla=Jornadas | business=1 | cycle=24 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/ExtraTaskCategory?id=1&cycleId=24&BusinessNameId=1&cycleId=24 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:36.832760 - REQUEST | tabla=Semanas | business=1 | cycle=24
+2026-06-10T09:56:36.861393 - ERROR REQUEST | tabla=Semanas | business=1 | cycle=24 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Week?id=1&cycleId=24&BusinessNameId=1&cycleId=24 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:36.863404 - REQUEST | tabla=Ciclos | business=1 | cycle=24
+2026-06-10T09:56:36.873206 - ERROR REQUEST | tabla=Ciclos | business=1 | cycle=24 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Cycle?id=1&BusinessNameId=1 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:36.881240 - REQUEST | tabla=Departamentos | business=1 | cycle=24
+2026-06-10T09:56:36.917661 - ERROR REQUEST | tabla=Departamentos | business=1 | cycle=24 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Department?id=1&BusinessNameId=1 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:36.937543 - BUSINESS | id=2 | ciclos=3
+2026-06-10T09:56:36.943571 - CYCLE | business=2 | cycle=29
+2026-06-10T09:56:36.965924 - PLAN | tabla=LyonAsistencias | business=2 | cycle=29 | fechas=2024-12-02->2026-06-09 | ventanas=80 | dias_por_ventana=7
+2026-06-10T09:56:36.975974 - REQUEST | tabla=LyonAsistencias | business=2 | cycle=29 | fechas=2024-12-02->2024-12-08 | ventana=1/80
+2026-06-10T09:56:36.996307 - ERROR REQUEST | tabla=LyonAsistencias | business=2 | cycle=29 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Assistance?id=2&startDate=2024-12-02&endDate=2024-12-08&employeeId=0&BusinessNameId=2 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.006349 - REQUEST | tabla=Variables | business=2 | cycle=29
+2026-06-10T09:56:37.012379 - ERROR REQUEST | tabla=Variables | business=2 | cycle=29 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Variable?id=2&cycleId=29&BusinessNameId=2&cycleId=29 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.014390 - REQUEST | tabla=Jornadas | business=2 | cycle=29
+2026-06-10T09:56:37.027457 - ERROR REQUEST | tabla=Jornadas | business=2 | cycle=29 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/ExtraTaskCategory?id=2&cycleId=29&BusinessNameId=2&cycleId=29 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.032490 - REQUEST | tabla=Semanas | business=2 | cycle=29
+2026-06-10T09:56:37.048585 - ERROR REQUEST | tabla=Semanas | business=2 | cycle=29 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Week?id=2&cycleId=29&BusinessNameId=2&cycleId=29 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.053117 - REQUEST | tabla=Ciclos | business=2 | cycle=29
+2026-06-10T09:56:37.066922 - ERROR REQUEST | tabla=Ciclos | business=2 | cycle=29 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Cycle?id=2&BusinessNameId=2 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.074957 - REQUEST | tabla=Departamentos | business=2 | cycle=29
+2026-06-10T09:56:37.093300 - ERROR REQUEST | tabla=Departamentos | business=2 | cycle=29 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Department?id=2&BusinessNameId=2 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.110750 - CYCLE | business=2 | cycle=30
+2026-06-10T09:56:37.133344 - PLAN | tabla=LyonAsistencias | business=2 | cycle=30 | fechas=2024-12-02->2026-06-09 | ventanas=80 | dias_por_ventana=7
+2026-06-10T09:56:37.144659 - REQUEST | tabla=LyonAsistencias | business=2 | cycle=30 | fechas=2024-12-02->2024-12-08 | ventana=1/80
+2026-06-10T09:56:37.159036 - ERROR REQUEST | tabla=LyonAsistencias | business=2 | cycle=30 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Assistance?id=2&startDate=2024-12-02&endDate=2024-12-08&employeeId=0&BusinessNameId=2 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.165216 - REQUEST | tabla=Variables | business=2 | cycle=30
+2026-06-10T09:56:37.175207 - ERROR REQUEST | tabla=Variables | business=2 | cycle=30 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Variable?id=2&cycleId=30&BusinessNameId=2&cycleId=30 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.179228 - REQUEST | tabla=Jornadas | business=2 | cycle=30
+2026-06-10T09:56:37.189026 - ERROR REQUEST | tabla=Jornadas | business=2 | cycle=30 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/ExtraTaskCategory?id=2&cycleId=30&BusinessNameId=2&cycleId=30 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.195062 - REQUEST | tabla=Semanas | business=2 | cycle=30
+2026-06-10T09:56:37.203610 - ERROR REQUEST | tabla=Semanas | business=2 | cycle=30 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Week?id=2&cycleId=30&BusinessNameId=2&cycleId=30 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.214255 - REQUEST | tabla=Ciclos | business=2 | cycle=30
+2026-06-10T09:56:37.224539 - ERROR REQUEST | tabla=Ciclos | business=2 | cycle=30 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Cycle?id=2&BusinessNameId=2 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.230559 - REQUEST | tabla=Departamentos | business=2 | cycle=30
+2026-06-10T09:56:37.246974 - ERROR REQUEST | tabla=Departamentos | business=2 | cycle=30 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Department?id=2&BusinessNameId=2 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.254765 - CYCLE | business=2 | cycle=31
+2026-06-10T09:56:37.264823 - PLAN | tabla=LyonAsistencias | business=2 | cycle=31 | fechas=2024-12-02->2026-06-09 | ventanas=80 | dias_por_ventana=7
+2026-06-10T09:56:37.266836 - REQUEST | tabla=LyonAsistencias | business=2 | cycle=31 | fechas=2024-12-02->2024-12-08 | ventana=1/80
+2026-06-10T09:56:37.287966 - ERROR REQUEST | tabla=LyonAsistencias | business=2 | cycle=31 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Assistance?id=2&startDate=2024-12-02&endDate=2024-12-08&employeeId=0&BusinessNameId=2 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.290985 - REQUEST | tabla=Variables | business=2 | cycle=31
+2026-06-10T09:56:37.302600 - ERROR REQUEST | tabla=Variables | business=2 | cycle=31 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Variable?id=2&cycleId=31&BusinessNameId=2&cycleId=31 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.309144 - REQUEST | tabla=Jornadas | business=2 | cycle=31
+2026-06-10T09:56:37.319536 - ERROR REQUEST | tabla=Jornadas | business=2 | cycle=31 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/ExtraTaskCategory?id=2&cycleId=31&BusinessNameId=2&cycleId=31 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.328203 - REQUEST | tabla=Semanas | business=2 | cycle=31
+2026-06-10T09:56:37.346944 - ERROR REQUEST | tabla=Semanas | business=2 | cycle=31 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Week?id=2&cycleId=31&BusinessNameId=2&cycleId=31 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.357999 - REQUEST | tabla=Ciclos | business=2 | cycle=31
+2026-06-10T09:56:37.371075 - ERROR REQUEST | tabla=Ciclos | business=2 | cycle=31 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Cycle?id=2&BusinessNameId=2 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.371075 - REQUEST | tabla=Departamentos | business=2 | cycle=31
+2026-06-10T09:56:37.380380 - ERROR REQUEST | tabla=Departamentos | business=2 | cycle=31 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Department?id=2&BusinessNameId=2 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.384092 - BUSINESS | id=3 | ciclos=3
+2026-06-10T09:56:37.386689 - CYCLE | business=3 | cycle=23
+2026-06-10T09:56:37.389663 - PLAN | tabla=LyonAsistencias | business=3 | cycle=23 | fechas=2024-12-02->2026-06-09 | ventanas=80 | dias_por_ventana=7
+2026-06-10T09:56:37.394323 - REQUEST | tabla=LyonAsistencias | business=3 | cycle=23 | fechas=2024-12-02->2024-12-08 | ventana=1/80
+2026-06-10T09:56:37.398656 - ERROR REQUEST | tabla=LyonAsistencias | business=3 | cycle=23 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Assistance?id=3&startDate=2024-12-02&endDate=2024-12-08&employeeId=0&BusinessNameId=3 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.398656 - REQUEST | tabla=Variables | business=3 | cycle=23
+2026-06-10T09:56:37.409382 - ERROR REQUEST | tabla=Variables | business=3 | cycle=23 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Variable?id=3&cycleId=23&BusinessNameId=3&cycleId=23 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.419684 - REQUEST | tabla=Jornadas | business=3 | cycle=23
+2026-06-10T09:56:37.426716 - ERROR REQUEST | tabla=Jornadas | business=3 | cycle=23 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/ExtraTaskCategory?id=3&cycleId=23&BusinessNameId=3&cycleId=23 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.430902 - REQUEST | tabla=Semanas | business=3 | cycle=23
+2026-06-10T09:56:37.432387 - ERROR REQUEST | tabla=Semanas | business=3 | cycle=23 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Week?id=3&cycleId=23&BusinessNameId=3&cycleId=23 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.440482 - REQUEST | tabla=Ciclos | business=3 | cycle=23
+2026-06-10T09:56:37.449373 - ERROR REQUEST | tabla=Ciclos | business=3 | cycle=23 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Cycle?id=3&BusinessNameId=3 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.454289 - REQUEST | tabla=Departamentos | business=3 | cycle=23
+2026-06-10T09:56:37.462621 - ERROR REQUEST | tabla=Departamentos | business=3 | cycle=23 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Department?id=3&BusinessNameId=3 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.462621 - CYCLE | business=3 | cycle=24
+2026-06-10T09:56:37.467782 - PLAN | tabla=LyonAsistencias | business=3 | cycle=24 | fechas=2024-12-02->2026-06-09 | ventanas=80 | dias_por_ventana=7
+2026-06-10T09:56:37.471200 - REQUEST | tabla=LyonAsistencias | business=3 | cycle=24 | fechas=2024-12-02->2024-12-08 | ventana=1/80
+2026-06-10T09:56:37.473825 - ERROR REQUEST | tabla=LyonAsistencias | business=3 | cycle=24 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Assistance?id=3&startDate=2024-12-02&endDate=2024-12-08&employeeId=0&BusinessNameId=3 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.473825 - REQUEST | tabla=Variables | business=3 | cycle=24
+2026-06-10T09:56:37.486891 - ERROR REQUEST | tabla=Variables | business=3 | cycle=24 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Variable?id=3&cycleId=24&BusinessNameId=3&cycleId=24 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.489830 - REQUEST | tabla=Jornadas | business=3 | cycle=24
+2026-06-10T09:56:37.489830 - ERROR REQUEST | tabla=Jornadas | business=3 | cycle=24 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/ExtraTaskCategory?id=3&cycleId=24&BusinessNameId=3&cycleId=24 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.500124 - REQUEST | tabla=Semanas | business=3 | cycle=24
+2026-06-10T09:56:37.505506 - ERROR REQUEST | tabla=Semanas | business=3 | cycle=24 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Week?id=3&cycleId=24&BusinessNameId=3&cycleId=24 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.509511 - REQUEST | tabla=Ciclos | business=3 | cycle=24
+2026-06-10T09:56:37.518014 - ERROR REQUEST | tabla=Ciclos | business=3 | cycle=24 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Cycle?id=3&BusinessNameId=3 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.522144 - REQUEST | tabla=Departamentos | business=3 | cycle=24
+2026-06-10T09:56:37.526108 - ERROR REQUEST | tabla=Departamentos | business=3 | cycle=24 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Department?id=3&BusinessNameId=3 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.526108 - CYCLE | business=3 | cycle=25
+2026-06-10T09:56:37.528352 - PLAN | tabla=LyonAsistencias | business=3 | cycle=25 | fechas=2024-12-02->2026-06-09 | ventanas=80 | dias_por_ventana=7
+2026-06-10T09:56:37.532382 - REQUEST | tabla=LyonAsistencias | business=3 | cycle=25 | fechas=2024-12-02->2024-12-08 | ventana=1/80
+2026-06-10T09:56:37.539987 - ERROR REQUEST | tabla=LyonAsistencias | business=3 | cycle=25 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Assistance?id=3&startDate=2024-12-02&endDate=2024-12-08&employeeId=0&BusinessNameId=3 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.543581 - REQUEST | tabla=Variables | business=3 | cycle=25
+2026-06-10T09:56:37.546561 - ERROR REQUEST | tabla=Variables | business=3 | cycle=25 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Variable?id=3&cycleId=25&BusinessNameId=3&cycleId=25 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.553159 - REQUEST | tabla=Jornadas | business=3 | cycle=25
+2026-06-10T09:56:37.558597 - ERROR REQUEST | tabla=Jornadas | business=3 | cycle=25 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/ExtraTaskCategory?id=3&cycleId=25&BusinessNameId=3&cycleId=25 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.558597 - REQUEST | tabla=Semanas | business=3 | cycle=25
+2026-06-10T09:56:37.567770 - ERROR REQUEST | tabla=Semanas | business=3 | cycle=25 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Week?id=3&cycleId=25&BusinessNameId=3&cycleId=25 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.570693 - REQUEST | tabla=Ciclos | business=3 | cycle=25
+2026-06-10T09:56:37.575596 - ERROR REQUEST | tabla=Ciclos | business=3 | cycle=25 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Cycle?id=3&BusinessNameId=3 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.575596 - REQUEST | tabla=Departamentos | business=3 | cycle=25
+2026-06-10T09:56:37.580463 - ERROR REQUEST | tabla=Departamentos | business=3 | cycle=25 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Department?id=3&BusinessNameId=3 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.580463 - BUSINESS | id=4 | ciclos=3
+2026-06-10T09:56:37.580463 - CYCLE | business=4 | cycle=25
+2026-06-10T09:56:37.588927 - PLAN | tabla=LyonAsistencias | business=4 | cycle=25 | fechas=2024-12-02->2026-06-09 | ventanas=80 | dias_por_ventana=7
+2026-06-10T09:56:37.588927 - REQUEST | tabla=LyonAsistencias | business=4 | cycle=25 | fechas=2024-12-02->2024-12-08 | ventana=1/80
+2026-06-10T09:56:37.593267 - ERROR REQUEST | tabla=LyonAsistencias | business=4 | cycle=25 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Assistance?id=4&startDate=2024-12-02&endDate=2024-12-08&employeeId=0&BusinessNameId=4 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.593267 - REQUEST | tabla=Variables | business=4 | cycle=25
+2026-06-10T09:56:37.600476 - ERROR REQUEST | tabla=Variables | business=4 | cycle=25 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Variable?id=4&cycleId=25&BusinessNameId=4&cycleId=25 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.601212 - REQUEST | tabla=Jornadas | business=4 | cycle=25
+2026-06-10T09:56:37.605827 - ERROR REQUEST | tabla=Jornadas | business=4 | cycle=25 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/ExtraTaskCategory?id=4&cycleId=25&BusinessNameId=4&cycleId=25 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.607973 - REQUEST | tabla=Semanas | business=4 | cycle=25
+2026-06-10T09:56:37.613018 - ERROR REQUEST | tabla=Semanas | business=4 | cycle=25 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Week?id=4&cycleId=25&BusinessNameId=4&cycleId=25 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.614334 - REQUEST | tabla=Ciclos | business=4 | cycle=25
+2026-06-10T09:56:37.621811 - ERROR REQUEST | tabla=Ciclos | business=4 | cycle=25 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Cycle?id=4&BusinessNameId=4 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.626449 - REQUEST | tabla=Departamentos | business=4 | cycle=25
+2026-06-10T09:56:37.630664 - ERROR REQUEST | tabla=Departamentos | business=4 | cycle=25 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Department?id=4&BusinessNameId=4 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.632417 - CYCLE | business=4 | cycle=26
+2026-06-10T09:56:37.637936 - PLAN | tabla=LyonAsistencias | business=4 | cycle=26 | fechas=2024-12-02->2026-06-09 | ventanas=80 | dias_por_ventana=7
+2026-06-10T09:56:37.642147 - REQUEST | tabla=LyonAsistencias | business=4 | cycle=26 | fechas=2024-12-02->2024-12-08 | ventana=1/80
+2026-06-10T09:56:37.642147 - ERROR REQUEST | tabla=LyonAsistencias | business=4 | cycle=26 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Assistance?id=4&startDate=2024-12-02&endDate=2024-12-08&employeeId=0&BusinessNameId=4 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.650098 - REQUEST | tabla=Variables | business=4 | cycle=26
+2026-06-10T09:56:37.653172 - ERROR REQUEST | tabla=Variables | business=4 | cycle=26 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Variable?id=4&cycleId=26&BusinessNameId=4&cycleId=26 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.653172 - REQUEST | tabla=Jornadas | business=4 | cycle=26
+2026-06-10T09:56:37.668736 - ERROR REQUEST | tabla=Jornadas | business=4 | cycle=26 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/ExtraTaskCategory?id=4&cycleId=26&BusinessNameId=4&cycleId=26 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.668736 - REQUEST | tabla=Semanas | business=4 | cycle=26
+2026-06-10T09:56:37.698621 - ERROR REQUEST | tabla=Semanas | business=4 | cycle=26 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Week?id=4&cycleId=26&BusinessNameId=4&cycleId=26 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.704226 - REQUEST | tabla=Ciclos | business=4 | cycle=26
+2026-06-10T09:56:37.721047 - ERROR REQUEST | tabla=Ciclos | business=4 | cycle=26 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Cycle?id=4&BusinessNameId=4 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.730015 - REQUEST | tabla=Departamentos | business=4 | cycle=26
+2026-06-10T09:56:37.743932 - ERROR REQUEST | tabla=Departamentos | business=4 | cycle=26 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Department?id=4&BusinessNameId=4 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.748461 - CYCLE | business=4 | cycle=27
+2026-06-10T09:56:37.756195 - PLAN | tabla=LyonAsistencias | business=4 | cycle=27 | fechas=2024-12-02->2026-06-09 | ventanas=80 | dias_por_ventana=7
+2026-06-10T09:56:37.767173 - REQUEST | tabla=LyonAsistencias | business=4 | cycle=27 | fechas=2024-12-02->2024-12-08 | ventana=1/80
+2026-06-10T09:56:37.785937 - ERROR REQUEST | tabla=LyonAsistencias | business=4 | cycle=27 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Assistance?id=4&startDate=2024-12-02&endDate=2024-12-08&employeeId=0&BusinessNameId=4 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.785937 - REQUEST | tabla=Variables | business=4 | cycle=27
+2026-06-10T09:56:37.794082 - ERROR REQUEST | tabla=Variables | business=4 | cycle=27 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Variable?id=4&cycleId=27&BusinessNameId=4&cycleId=27 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.798632 - REQUEST | tabla=Jornadas | business=4 | cycle=27
+2026-06-10T09:56:37.806468 - ERROR REQUEST | tabla=Jornadas | business=4 | cycle=27 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/ExtraTaskCategory?id=4&cycleId=27&BusinessNameId=4&cycleId=27 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.814046 - REQUEST | tabla=Semanas | business=4 | cycle=27
+2026-06-10T09:56:37.824227 - ERROR REQUEST | tabla=Semanas | business=4 | cycle=27 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Week?id=4&cycleId=27&BusinessNameId=4&cycleId=27 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.828246 - REQUEST | tabla=Ciclos | business=4 | cycle=27
+2026-06-10T09:56:37.844340 - ERROR REQUEST | tabla=Ciclos | business=4 | cycle=27 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Cycle?id=4&BusinessNameId=4 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.846349 - REQUEST | tabla=Departamentos | business=4 | cycle=27
+2026-06-10T09:56:37.854396 - ERROR REQUEST | tabla=Departamentos | business=4 | cycle=27 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Department?id=4&BusinessNameId=4 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.858664 - BUSINESS | id=5 | ciclos=1
+2026-06-10T09:56:37.860673 - CYCLE | business=5 | cycle=23
+2026-06-10T09:56:37.864689 - PLAN | tabla=LyonAsistencias | business=5 | cycle=23 | fechas=2024-12-02->2026-06-09 | ventanas=80 | dias_por_ventana=7
+2026-06-10T09:56:37.868706 - REQUEST | tabla=LyonAsistencias | business=5 | cycle=23 | fechas=2024-12-02->2024-12-08 | ventana=1/80
+2026-06-10T09:56:37.872723 - ERROR REQUEST | tabla=LyonAsistencias | business=5 | cycle=23 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Assistance?id=5&startDate=2024-12-02&endDate=2024-12-08&employeeId=0&BusinessNameId=5 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.874730 - REQUEST | tabla=Variables | business=5 | cycle=23
+2026-06-10T09:56:37.878747 - ERROR REQUEST | tabla=Variables | business=5 | cycle=23 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Variable?id=5&cycleId=23&BusinessNameId=5&cycleId=23 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.880755 - REQUEST | tabla=Jornadas | business=5 | cycle=23
+2026-06-10T09:56:37.884774 - ERROR REQUEST | tabla=Jornadas | business=5 | cycle=23 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/ExtraTaskCategory?id=5&cycleId=23&BusinessNameId=5&cycleId=23 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.889300 - REQUEST | tabla=Semanas | business=5 | cycle=23
+2026-06-10T09:56:37.893054 - ERROR REQUEST | tabla=Semanas | business=5 | cycle=23 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Week?id=5&cycleId=23&BusinessNameId=5&cycleId=23 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.895066 - REQUEST | tabla=Ciclos | business=5 | cycle=23
+2026-06-10T09:56:37.899083 - ERROR REQUEST | tabla=Ciclos | business=5 | cycle=23 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Cycle?id=5&BusinessNameId=5 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.901091 - REQUEST | tabla=Departamentos | business=5 | cycle=23
+2026-06-10T09:56:37.905127 - ERROR REQUEST | tabla=Departamentos | business=5 | cycle=23 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Department?id=5&BusinessNameId=5 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.907138 - BUSINESS | id=6 | ciclos=1
+2026-06-10T09:56:37.909161 - CYCLE | business=6 | cycle=5
+2026-06-10T09:56:37.911179 - PLAN | tabla=LyonAsistencias | business=6 | cycle=5 | fechas=2024-12-02->2026-06-09 | ventanas=80 | dias_por_ventana=7
+2026-06-10T09:56:37.913188 - REQUEST | tabla=LyonAsistencias | business=6 | cycle=5 | fechas=2024-12-02->2024-12-08 | ventana=1/80
+2026-06-10T09:56:37.915197 - ERROR REQUEST | tabla=LyonAsistencias | business=6 | cycle=5 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Assistance?id=6&startDate=2024-12-02&endDate=2024-12-08&employeeId=0&BusinessNameId=6 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.919219 - REQUEST | tabla=Variables | business=6 | cycle=5
+2026-06-10T09:56:37.922747 - ERROR REQUEST | tabla=Variables | business=6 | cycle=5 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Variable?id=6&cycleId=5&BusinessNameId=6&cycleId=5 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.924756 - REQUEST | tabla=Jornadas | business=6 | cycle=5
+2026-06-10T09:56:37.928774 - ERROR REQUEST | tabla=Jornadas | business=6 | cycle=5 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/ExtraTaskCategory?id=6&cycleId=5&BusinessNameId=6&cycleId=5 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.928774 - REQUEST | tabla=Semanas | business=6 | cycle=5
+2026-06-10T09:56:37.932794 - ERROR REQUEST | tabla=Semanas | business=6 | cycle=5 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Week?id=6&cycleId=5&BusinessNameId=6&cycleId=5 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.934801 - REQUEST | tabla=Ciclos | business=6 | cycle=5
+2026-06-10T09:56:37.938831 - ERROR REQUEST | tabla=Ciclos | business=6 | cycle=5 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Cycle?id=6&BusinessNameId=6 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.940842 - REQUEST | tabla=Departamentos | business=6 | cycle=5
+2026-06-10T09:56:37.944857 - ERROR REQUEST | tabla=Departamentos | business=6 | cycle=5 | HTTPSConnectionPool(host='lyon.santos.com.mx', port=443): Max retries exceeded with url: /LyonUnificadoApi/api/Department?id=6&BusinessNameId=6 (Caused by NameResolutionError("HTTPSConnection(host='lyon.santos.com.mx', port=443): Failed to resolve 'lyon.santos.com.mx' ([Errno 11001] getaddrinfo failed)"))
+2026-06-10T09:56:37.944857 - FIN | requests=141 | registros_recibidos=161948 | registros_insertados=160583 | errores=81
